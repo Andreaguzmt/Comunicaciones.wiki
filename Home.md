@@ -6,3 +6,4 @@ Para la parte de adquisicion de datos se implemento el uso de tres sensores anal
 
 ## Esquematico y Materiales
 ![](https://github.com/Andreaguzmt/Comunicaciones/blob/296912ac2ea838d9c28857eae6e559f2e6cd3734/esquematico.jpg)
+<img src="/Andreaguzmt/Comunicaciones/blob/296912ac2ea838d9c28857eae6e559f2e6cd3734/esquematico.jpg" width="28">
