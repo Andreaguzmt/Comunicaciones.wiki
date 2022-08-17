@@ -40,25 +40,20 @@ Para la implementacion final se tuvo en cuanta el siguiente diagrama de cinexion
 
 ### Protocolo RS-232
 <p align="justify">
-Este protocolo es una normativa de comunicación serial el cual define especificaciones tanto mecánicas, eléctricas, asi como la regulación de transmision de los datos ademas del cableado, las señales eléctricas y los conceptos en los que debe basarse[2].
+Este protocolo  de transferencia de datos, diseñado para controlar la comunicación serial. Utilizado para la organizacion de datos los cuales fluyen desde una terminar de datos[2] DTE (Data Terminal Equipment)[3], como un terminal o transmisor., y un receptor u otro equipo de comunicacion de datos DCE (Data Comunication Equipment)[3].La velocidad de comunicacion es afectada por la distancia existente entre los dispositivos involucrados.
 <p align="justify">
 
 <center>
-<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/296912ac2ea838d9c28857eae6e559f2e6cd3734/rs2321.jpg" height="900" width="360" ></a>
+<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/a8077a27ef9438131a510a211ba4b4a33b770d81/rs2321.jpg" height="150" width="250" ></a>
 </center>
-### Especificaciones:
-<ul>
-<li> Mecánicas:</li>
-<p align="justify">
-Consiste en un conector tipo DB-25 el cual cuenta con 25 pines, aunque tambien se puede utilizar el conector DB-9 el cual cuenta con 9 pines. 
-Este peotocolo tambien define que el conector hembra sera situado en los DCE (Data Comunication Equipment), es to quiere decir que es situado en el equipo de comunicaccion de datos y esta conectado al computador [3] y el conector macho, en los DTE (Data Terminal Equipment), en otras palabras al equipo de terminal de datos y en un equipo que convierte información en señales y vicevesa[3]. 
-<p align="justify">
-<li> Eléctricas: </li>
-<p align="justify">
 
 <p align="justify">
-<li> Lógicas </li>
-</ul>
+La comunicacion serial puede establecerse de dos modos, duplex o semiduplex.
+<ol>
+<li> Duplex: permite que el en vio y recepcion de los datos se realice simultaneamente, mediante el uso de diferentes hilos para la transmision y la recepción. 
+</ol> Semiduplex: esta utiliza solamente una linea tanto para la transmision y la recepcion de los datos, edando como resultado una operacion limitada, esta solo se puede configurar ya sea para la transmision o la recepcion de datos, mas no para la dos al tiempo.
+<p align="justify">
+
 
 ### Sitema embebido
 <p align="justify">
@@ -85,7 +80,7 @@ Este peotocolo tambien define que el conector hembra sera situado en los DCE (Da
 ## Bibliografia
 <p>[1] <span itemprop="publisher">Universidad Militar Nueva Granada </span>, <time itemprop="datePublished">2022</time>. [Cajica-Cundinamarca]. <cite itemprop="name">Guia de Laboratorio, Protocolo de comunicación </cite>. </p>
 
-<p>[2] <cite itemprop="name"> Caicedo M. Steven, Parede C. Jeanneth y Ponguillo I. Ronald</cite> <span itemprop="publisher"> Espol </span>, <time itemprop="datePublished"> 04 de junio de 2014 </time> <cite itemprop="name"> Analizador de protocolo RS-232, FFGA y NIOS II </cite>. http://www.dspace.espol.edu.ec/bitstream/123456789/25488/1/Resumen%20de%20Tesis%20SCaicedo%2c%20JParedes%2c%20director%20de%20tesis%20Msig.%20Ronald%20Ponguillo%20I.%2021%20feb%202014.pdf </p>
+<p>[2] <span itemprop="author"><span style="text-transform:uppercase;">Weis</span>, Olga</span> <span itemprop="publisher"> Virtual Serial Port </span>, <time itemprop="datePublished"> 20 de octubre de 2020 </time> <cite itemprop="name"> Diferencia entre RS232 y RS485 - casos de uso y tecnología. </cite>. https://www.virtual-serial-port.org/es/article/what-is-serial-port/rs232-vs-rs485.html#RS232</p>
 
 <p>[3] <span itemprop="publisher">Schneider Electronic </span>, <time itemprop="datePublished"> 28 de Septiembre de 2021 </time>. <cite itemprop="name"> Cual es la diferencia entre dispositivos DTE y DCE </cite>. https://www.se.com/co/es/faqs/FA300859/</p>
 
