@@ -5,4 +5,4 @@ En el presente se ve evidenciado el desarollo de la guia uno del laboratorio cor
 Para la parte de adquisicion de datos se implemento el uso de tres sensores analogicos, un sensor de posición "potenciometro", un sensor de distancia "sensor ultrasonico" y un sensor de humedad "sensor de humedad de suelo YL69", los cuales envian las lecturas relizadas al embebido (ESP32) y estas son procesadas, y por ultimo en la ingterfaz grafica se evidencia tanto el valor de lectura promedio de una muestra de datos segun el sensor, en un valor fijo, como el comportamiento del sensor, es decir la varioacion de lecturas en un determinasdo instangte de tiempo mediante graficas.  
 
 ## Esquematico y Materiales
-![Aquí la descripción de la imagen por si no carga](https://raw.githubusercontent.com/Andreaguzmt/Comunicaciones/master/assets/esquematico.jpg)
+![](https://github.com/Andreaguzmt/Comunicaciones/blob/296912ac2ea838d9c28857eae6e559f2e6cd3734/esquematico.jpg)
