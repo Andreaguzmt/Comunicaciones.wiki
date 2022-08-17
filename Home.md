@@ -40,7 +40,25 @@ Para la implementacion final se tuvo en cuanta el siguiente diagrama de cinexion
 
 ### Protocolo RS-232
 <p align="justify">
+Este protocolo es una normativa de comunicación serial el cual define especificaciones tanto mecánicas, eléctricas, asi como la regulación de transmision de los datos ademas del cableado, las señales eléctricas y los conceptos en los que debe basarse[2].
 <p align="justify">
+
+<center>
+<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/296912ac2ea838d9c28857eae6e559f2e6cd3734/rs2321.jpg" height="900" width="360" ></a>
+</center>
+### Especificaciones:
+<ul>
+<li> Mecánicas:</li>
+<p align="justify">
+Consiste en un conector tipo DB-25 el cual cuenta con 25 pines, aunque tambien se puede utilizar el conector DB-9 el cual cuenta con 9 pines. 
+Este peotocolo tambien define que el conector hembra sera situado en los DCE (Data Comunication Equipment), es to quiere decir que es situado en el equipo de comunicaccion de datos y esta conectado al computador [3] y el conector macho, en los DTE (Data Terminal Equipment), en otras palabras al equipo de terminal de datos y en un equipo que convierte información en señales y vicevesa[3]. 
+<p align="justify">
+<li> Eléctricas: </li>
+<p align="justify">
+
+<p align="justify">
+<li> Lógicas </li>
+</ul>
 
 ### Sitema embebido
 <p align="justify">
@@ -67,7 +85,9 @@ Para la implementacion final se tuvo en cuanta el siguiente diagrama de cinexion
 ## Bibliografia
 <p>[1] <span itemprop="publisher">Universidad Militar Nueva Granada </span>, <time itemprop="datePublished">2022</time>. [Cajica-Cundinamarca]. <cite itemprop="name">Guia de Laboratorio, Protocolo de comunicación </cite>. </p>
 
-<p>[] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
-<p>[] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
+<p>[] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. cite itemprop="name"> </cite>.  </p>
+
+<p>[] <span itemprop="publisher">Schneider Electronic </span>, <time itemprop="datePublished"> 28 de Septiembre de 2021 </time>. <cite itemprop="name"> Cual es la diferencia entre dispositivos DTE y DCE </cite>. https://www.se.com/co/es/faqs/FA300859/</p>
+
 <p>[] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
 <p>[] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
