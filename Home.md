@@ -1,1 +1,4 @@
-Welcome to the Comunicaciones wiki!
+# Comunicación serial Protocolo RS-232
+
+## Descripción 
+En el presente se ve evidenciado el desarollo de la guia uno del laboratorio, "Portocolo de comunicación", la cual planteaba como objetico el desarrollo un protocolo que permitiera la comunicación entre dos sistemas para intercambiar datos de manera ordenada entre un computador y un sistema embebido, en esto se llebo a cabo implementando el protocolo de comunicacion RS-232, un sistema embebido correspondiante a uan ESP232 y para la visualizacionde datos en el computador se implemento una interfaz grafica realizada en Matlab, para la parte de adquisicion de datos se implremento el uso de tres sensores analogicos, un sensor de posicion "potneciometro", un sensor de distancia "sensor ultrasonico" y un sensor de humedad "sensor de humedad de suelo", los cuales enviaban las lecturas relizadas al controlador (ESP32), estas son procesadas, por ultimo en la ingterfaz grafica de evidenciaba tanto el valor de lectura promedio de una muestra de datos, en valor conastante, como el comportamiento del sensor, es decir la varioacion de lecturas en un determinasdo instangte de tiempo.
