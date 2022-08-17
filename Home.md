@@ -85,9 +85,9 @@ Este peotocolo tambien define que el conector hembra sera situado en los DCE (Da
 ## Bibliografia
 <p>[1] <span itemprop="publisher">Universidad Militar Nueva Granada </span>, <time itemprop="datePublished">2022</time>. [Cajica-Cundinamarca]. <cite itemprop="name">Guia de Laboratorio, Protocolo de comunicación </cite>. </p>
 
-<p>[] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. cite itemprop="name"> </cite>.  </p>
+<p>[2] <cite itemprop="name"> Caicedo M. Steven, Parede C. Jeanneth y Ponguillo I. Ronald</cite> <span itemprop="publisher"> Espol </span>, <time itemprop="datePublished"> 04 de junio de 2014 </time> <cite itemprop="name"> Analizador de protocolo RS-232, FFGA y NIOS II </cite>. http://www.dspace.espol.edu.ec/bitstream/123456789/25488/1/Resumen%20de%20Tesis%20SCaicedo%2c%20JParedes%2c%20director%20de%20tesis%20Msig.%20Ronald%20Ponguillo%20I.%2021%20feb%202014.pdf </p>
 
-<p>[] <span itemprop="publisher">Schneider Electronic </span>, <time itemprop="datePublished"> 28 de Septiembre de 2021 </time>. <cite itemprop="name"> Cual es la diferencia entre dispositivos DTE y DCE </cite>. https://www.se.com/co/es/faqs/FA300859/</p>
+<p>[3] <span itemprop="publisher">Schneider Electronic </span>, <time itemprop="datePublished"> 28 de Septiembre de 2021 </time>. <cite itemprop="name"> Cual es la diferencia entre dispositivos DTE y DCE </cite>. https://www.se.com/co/es/faqs/FA300859/</p>
 
-<p>[] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
-<p>[] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
+<p>[4] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
+<p>[5] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
