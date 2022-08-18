@@ -36,12 +36,30 @@ Para la implementacion final se tuvo en cuanta el siguiente diagrama de cinexion
 
 ### Protocolos de comunicación
 <p align="justify">
+La comunicacion serial se logra mediante el uso de dos principales protocolos, permitiendo la transferencia de datos asíncronicamente como sincronicamente.
+
+<ol>
+<li> Transferencia Asincrónica: El emisor debe proporcionar una señal sincrónica antes de realizar la transferencia de caulquier dato. esto se realiza antes del envio de cada mensaje transmitido. Se caracteriza por:
+ <ol>
+  <li> No es necesario una señal de reloj entre el remitente y el receptor.
+  <li> Transmision de datos a mayores distancias.
+  <li> Es mas confiable la transmision de datos.
+ </ol>
+Algunos de los protocolos que usan la transmision de datos de manera asincronica son, RS-232,, RS-422 o RS-485
+
+<li> Transferencia Sincronica: Tanto el emisor como el receptor utilizan la misma señal de reloj durante la transferncia de datos. Se caracteriza por:
+ <ol>
+  <li> Esta admite una velocidad de transmision alta.
+  <li> Se debe tener la comunicacion de la señal de reloj entre emisor y receptor.
+  <li> Es requerido la configuracion maestro/esclavo para la implementacion de esta transmision de datos.
+ </ol>
+</ol>
 
 </p>
 
 ### Protocolo RS-232
 <p align="justify">
-Este protocolo  de transferencia de datos, diseñado para controlar la comunicación serial. Utilizado para la organizacion de datos los cuales fluyen desde una terminar de datos[2] DTE (Data Terminal Equipment)[3], como un terminal o transmisor., y un receptor u otro equipo de comunicacion de datos DCE (Data Comunication Equipment)[3].La velocidad de comunicacion es afectada por la distancia existente entre los dispositivos involucrados.
+El RS significa Estandar Recomendado, este protocolo  de transferencia de datos es de manera asincronica, diseñado para controlar la comunicación serial. Utilizado para la organizacion de datos los cuales fluyen desde una terminar de datos[2] DTE (Data Terminal Equipment)[3], como un terminal o transmisor., y un receptor u otro equipo de comunicacion de datos DCE (Data Comunication Equipment)[3].La velocidad de comunicacion es afectada por la distancia existente entre los dispositivos involucrados, esta permite una longitud de cable de 50ft, y porporciona medios de implementacion para full-duplex con velocidad hasta de 1Mbps.
 </p>
 
 <center>
@@ -100,7 +118,8 @@ Un ejemplo de transmisión semiduplex es la señal que se envía de una estació
 
 <p>[4] <span itemprop="author"><span style="text-transform:uppercase;">Weis</span>, Olga</span> <span itemprop="publisher"> Serial Port Monitor </span>, <time itemprop="datePublished">  10 de febrero de 2020</time>. <cite itemprop="name"> Protocolos de comunicación. Principales tipos de transferencia serie </cite>. https://www.serial-port-monitor.org/es/articles/serial-communication/types-of-serial-protocols/ </p>
 
-<p>[5] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
-<p>[5] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
+<p>[5] <span itemprop="publisher"> Cisco </span>. <cite itemprop="name"> Transmisión de datos en la red </cite>. http://www.cca.org.mx/profesores/abc/pdfs/cisco/cisco_0.pdf </p>
+
+<p>[5] <span itemprop="publisher">  </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
 <p>[5] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
 <p>[5] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
