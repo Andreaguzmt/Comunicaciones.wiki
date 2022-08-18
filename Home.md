@@ -9,7 +9,7 @@ Para la parte de adquisicion de datos se implemento el uso de tres sensores anal
 ## Esquematico y Materiales
 <p align="justify">
 A continuacion se encuantra el esquematico fisico implementado para el la comunicaion serial entre el embebido y el computador, sonde se evidencia las conexiones en el enbebido tanto  de los sensores utilizados (potenciometro, sensor ultrasonico y sensor YL69), como el modulo de conexion RS-232, este ultimo se evidencia como un conector tipo VGA, aunque en la implementación este fue reemplazado por un conector USB, tambien se encuentran las especificaciones de los sensores utilizados, y del conector, al ser la primera idea de implementación, esta tuvo ciertas modificaciones.
-<p align="justify">
+</p>
 
 <center>
 <a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/296912ac2ea838d9c28857eae6e559f2e6cd3734/esquematico.jpg" height="900" width="360" ></a>
@@ -17,7 +17,7 @@ A continuacion se encuantra el esquematico fisico implementado para el la comuni
 
 <p align="justify">
 Para la implementacion final se tuvo en cuanta el siguiente diagrama de cinexion, con el cambio tanto del conector del potocolo, y los pines utilizados para la conexion en el embebido.
-<p align="justify">
+</p>
 
 ### Pines de conexión:
 <ol>
@@ -32,16 +32,17 @@ Para la implementacion final se tuvo en cuanta el siguiente diagrama de cinexion
 ### Intercambio de datos 
 <p align="justify">
 
-<p align="justify">
+</p>
 
 ### Protocolos de comunicación
 <p align="justify">
-<p align="justify">
+
+</p>
 
 ### Protocolo RS-232
 <p align="justify">
 Este protocolo  de transferencia de datos, diseñado para controlar la comunicación serial. Utilizado para la organizacion de datos los cuales fluyen desde una terminar de datos[2] DTE (Data Terminal Equipment)[3], como un terminal o transmisor., y un receptor u otro equipo de comunicacion de datos DCE (Data Comunication Equipment)[3].La velocidad de comunicacion es afectada por la distancia existente entre los dispositivos involucrados.
-<p align="justify">
+</p>
 
 <center>
 <a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/a8077a27ef9438131a510a211ba4b4a33b770d81/rs2321.jpg" height="150" width="250" ></a>
@@ -51,31 +52,44 @@ Este protocolo  de transferencia de datos, diseñado para controlar la comunicac
 La comunicacion serial puede establecerse de dos modos, duplex o semiduplex.
 <ol>
 <li> Duplex: permite que el en vio y recepcion de los datos se realice simultaneamente, mediante el uso de diferentes hilos para la transmision y la recepción. 
-</ol> Semiduplex: esta utiliza solamente una linea tanto para la transmision y la recepcion de los datos, edando como resultado una operacion limitada, esta solo se puede configurar ya sea para la transmision o la recepcion de datos, mas no para la dos al tiempo.
-<p align="justify">
+<ol>
+<li> Half - Duplex: Cuando los datos circulan en una sola dirección por vez, la transmisión se denomina half-duplex. En la transmisión half-duplex, el canal de comunicaciones permite alternar la transmisión en dos direcciones, pero no en ambas direcciones simultáneamente.
+
+Un ejemplo so las radios bidireccionales, como las de emergencias o policias cuando xse presiona el botón del micrófono para transmitir, no se puede oír a la persona que se encuentra en el otro extremo. Si las personas en ambos extremos intentan hablar al mismo tiempo, no se establece ninguna de las transmisiones.
+
+<li> Full - Duplex: Cuando los datos fluyen en ambas direcciones al mismo tiempo, la transmisión se denomina full-dúplex. Aunque los datos viajan en ambas direcciones, el ancho de banda se mide en una sola dirección. La tecnología de red dual mejora el rendimiento de la red al permitir envía y recibe datos al mismo tiempo.
+
+Un ejemplo de comunicación bidireccional es una conversación telefónica. En donde ambas partes pueden hablar y escuchar al mismo tiempo.
+</ol>
+
+<li> Semiduplex: También denominado unidireccional, es una transmisión única, de una sola dirección. Esta utiliza solamente una linea tanto para la transmision y la recepcion de los datos, edando como resultado una operacion limitada, esta solo se puede configurar ya sea para la transmision o la recepcion de datos, mas no para la dos al tiempo.
+
+Un ejemplo de transmisión semiduplex es la señal que se envía de una estación de TVa la TV de su casa.
+</ol> 
+</p >
 
 
 ### Sitema embebido
 <p align="justify">
-<p align="justify">
+</p >
 
 ### Matlab
 <p align="justify">
-<p align="justify">
+</p >
 
 ### Sensores analogicos
 <p align="justify">
-<p align="justify">
+</p >
 
 ## Resultados
 <p align="justify">
 
-<p align="justify">
+</p >
 
 ## Conclusiones
 <p align="justify">
 
-<p align="justify">
+</p >
 
 ## Bibliografia
 <p>[1] <span itemprop="publisher">Universidad Militar Nueva Granada </span>, <time itemprop="datePublished">2022</time>. [Cajica-Cundinamarca]. <cite itemprop="name">Guia de Laboratorio, Protocolo de comunicación </cite>. </p>
@@ -84,5 +98,9 @@ La comunicacion serial puede establecerse de dos modos, duplex o semiduplex.
 
 <p>[3] <span itemprop="publisher">Schneider Electronic </span>, <time itemprop="datePublished"> 28 de Septiembre de 2021 </time>. <cite itemprop="name"> Cual es la diferencia entre dispositivos DTE y DCE </cite>. https://www.se.com/co/es/faqs/FA300859/</p>
 
-<p>[4] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
+<p>[4] <span itemprop="author"><span style="text-transform:uppercase;">Weis</span>, Olga</span> <span itemprop="publisher"> Serial Port Monitor </span>, <time itemprop="datePublished">  10 de febrero de 2020</time>. <cite itemprop="name"> Protocolos de comunicación. Principales tipos de transferencia serie </cite>. https://www.serial-port-monitor.org/es/articles/serial-communication/types-of-serial-protocols/ </p>
+
+<p>[5] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
+<p>[5] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
+<p>[5] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
 <p>[5] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
