@@ -45,6 +45,7 @@ La comunicacion serial se logra mediante el uso de dos principales protocolos, p
   <li> Transmision de datos a mayores distancias.
   <li> Es mas confiable la transmision de datos.
  </ol>
+
 Algunos de los protocolos que usan la transmision de datos de manera asincronica son, RS-232,, RS-422 o RS-485
 
 <li> Transferencia Sincronica: Tanto el emisor como el receptor utilizan la misma señal de reloj durante la transferncia de datos. Se caracteriza por:
@@ -55,6 +56,7 @@ Algunos de los protocolos que usan la transmision de datos de manera asincronica
  </ol>
 </ol>
 
+Algunos de los protocolos que usan la transmision de datos de manera sincronica son, I2C (circuito inter-integrado), SPI (interfaz periférica en serie), CAN, USB, o Microwire
 </p>
 
 ### Protocolo RS-232
@@ -63,7 +65,7 @@ El RS significa Estandar Recomendado, este protocolo  de transferencia de datos 
 </p>
 
 <center>
-<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/a8077a27ef9438131a510a211ba4b4a33b770d81/rs2321.jpg" height="150" width="250" ></a>
+<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/7589eaf766d2bc39cc006d9858cad3e041f57f42/imagen_2022-08-18_062213189.png" height="150" width="250" ></a>
 </center>
 
 <p align="justify">
@@ -71,6 +73,7 @@ La comunicacion serial puede establecerse de dos modos, duplex o semiduplex.
 <ol>
 <li> Duplex: permite que el en vio y recepcion de los datos se realice simultaneamente, mediante el uso de diferentes hilos para la transmision y la recepción. 
 <ol>
+
 <li> Half - Duplex: Cuando los datos circulan en una sola dirección por vez, la transmisión se denomina half-duplex. En la transmisión half-duplex, el canal de comunicaciones permite alternar la transmisión en dos direcciones, pero no en ambas direcciones simultáneamente.
 
 Un ejemplo so las radios bidireccionales, como las de emergencias o policias cuando xse presiona el botón del micrófono para transmitir, no se puede oír a la persona que se encuentra en el otro extremo. Si las personas en ambos extremos intentan hablar al mismo tiempo, no se establece ninguna de las transmisiones.
