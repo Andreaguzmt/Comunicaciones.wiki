@@ -29,7 +29,7 @@ Para la implementacion final se tuvo en cuanta el siguiente diagrama de cinexion
 
 ## Conceptos 
 
-### Intercambio de datos 
+### Transmision de datos.
 <p align="justify">
 
 </p>
