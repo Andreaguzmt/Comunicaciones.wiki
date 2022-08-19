@@ -69,13 +69,24 @@ La transmision de datos sepuede realizar por medios alambricos como por medios g
            velocidad de transmision del orden de 10 Mbps.
       </ol>
 </ol>
+<p align="justify">
 La transmision de los datos puede realizarse de manera paralela o en serie. 
+</p>
+<center>
+<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/6fb78264f9a5d888e24043d05581ade82e87acb4/transferencia.png" </a>
+</center>
 
 <ol>
 <li>Transmision paralela</li>
-     El envio de datos de realiza de byte en byte, sobre un minimo de 8 
-     lineas paralelas a travez de una interfaz paralela.
+     El envio de datos de realiza de byte en byte, sobre un minimo de 8 lineas paralelas a travez de una interfaz paralela.
 <li>Transmision en serie</li>
+     El envio de datos bit en bit se realiza en una interfaz en serie. esta tambien se encuantra de modo asincronica y sincronica.
+<ol>
+<li> Asincronica</li>
+Es necesario una señal identificacion al inicio del caracter el cual se denomina bit de arranque, y una señal de paradaa la cual finaliza el caracter.
+<li> Sincronica</li>
+El transmisor y receptor utilian las misma frecuencia del reloj, ya que la transmision es realizada por bloques, se definen en dos grupos de bits, delimitadores uno para el inicio y otro para la finalizacion del bloque.
+</ol>
 </ol>
 </p>
 
@@ -149,7 +160,9 @@ Un ejemplo de transmisión semiduplex es la señal que se envía de una estació
 
 ## Resultados
 <p align="justify">
+Se implementa la conexion y construccion fisica del sistema de adquisicion el cual cuenta conlos sensores de posicion, temperatura y humedad, como se ve acontinuacion.
 
+Se utiliza un conector RS-232 tipo usb para la comunicacion serial, la cual permite la adquisicion de los datos utlizados, el microcontrolador se configura para la adquisicion de los datos, los cuales son 
 </p >
 
 ## Conclusiones
@@ -168,6 +181,7 @@ Un ejemplo de transmisión semiduplex es la señal que se envía de una estació
 
 <p>[5] <span itemprop="publisher"> Cisco </span>. <cite itemprop="name"> Transmisión de datos en la red </cite>. http://www.cca.org.mx/profesores/abc/pdfs/cisco/cisco_0.pdf </p>
 
-<p>[5] <span itemprop="publisher">  </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
+<p>[6] <span itemprop="publisher"> Definición </span> <cite itemprop="name">Transmision de datos. </cite>. https://definicion.xyz/transmision-de-datos/ </p>
+
 <p>[5] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
 <p>[5] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
