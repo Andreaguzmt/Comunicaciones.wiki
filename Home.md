@@ -9,7 +9,7 @@ Para la parte de adquisicion de datos se implemento el uso de tres sensores anal
 
 ## Esquematico y Materiales
 <p align="justify">
-A continuacion se encuantra el esquematico fisico implementado para el la comunicaion serial entre el embebido y el computador, sonde se evidencia las conexiones en el enbebido tanto  de los sensores utilizados (potenciometro, sensor LM35 y sensor YL69), como el modulo de conexion RS-232, este ultimo se evidencia como un conector tipo VGA, aunque en la implementación este fue reemplazado por un conector USB, tambien se encuentran las especificaciones de los sensores utilizados, y del conector, al ser la primera idea de implementación, esta tuvo ciertas modificaciones.
+A continuacion se encuentra el esquematico fisico implementado para el la comunicaion serial entre el embebido y el computador, donde se evidencia las conexiones en el embebido tanto  de los sensores utilizados (potenciometro, sensor LM35 y sensor YL69), como el modulo de conexion RS-232, este ultimo se evidencia como un conector tipo VGA, aunque en la implementación este fue reemplazado por un conector USB, tambien se encuentran las especificaciones de los sensores utilizados, y del conector, al ser la primera idea de implementación, esta tuvo ciertas modificaciones.
 </p>
 
 <center>
@@ -17,7 +17,7 @@ A continuacion se encuantra el esquematico fisico implementado para el la comuni
 </center>
 
 <p align="justify">
-Para la implementacion final se tuvo en cuanta el siguiente diagrama de cinexion, con el cambio tanto del conector del potocolo, y los pines utilizados para la conexion en el embebido.
+Para la implementacion final se tuvo en cuenta el siguiente diagrama de cinexion, con el cambio tanto del conector del potocolo, y los pines utilizados para la conexion en el embebido.
 </p>
 
 ### Pines de conexión:
