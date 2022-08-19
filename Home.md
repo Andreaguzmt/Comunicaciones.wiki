@@ -156,8 +156,13 @@ Inicialmente se realiza la contruccion fisica del sistema descrito anteriormente
 La programacion de adquisicion de los datos es realizada en arduino, establecinedo una velocidad de trabajo de 9600, este programa recibe una señal desde matlab, la cual especifica conque sensor se quiere trabajar, esta señal es enviada al seleccionar algunos de los botones en la interfaz grafica, el caracter enviado por el programa es de tipo char, este realiza una comparartiva en el microcontrolador y realiza la visualizacion de 1000 muestras en la interfaz grafica. 
 
 <center>
-<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/cbc78598ea09fb3c8ff330f0e9334b635e67863c/WhatsApp%20Image%202022-08-19%20at%2012.14.12%20PM.jpeg" height="900" width="360" ></a>
+<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/6043871345420241142174a0f0feffc3d57dbc85/appScreenshot.png" height="900" width="360" ></a>
 </center>
+
+<center>
+<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/6043871345420241142174a0f0feffc3d57dbc85/WhatsApp%20Image%202022-08-19%20at%2012.17.33%20PM.jpeg" height="900" width="360" ></a>
+</center>
+
 
 </p >
 
