@@ -163,7 +163,9 @@ La programacion de adquisicion de los datos es realizada en arduino, establecine
 
 ## Conclusiones
 <p align="justify">
-
+El protocolo RS232 es uno de los protocolos más ulties para comunicación seríal de diferentes dispositivos pues este permite transmisión de datos tipo duplex,y diferentes configuraciones como la velocidad de envío de datos y las posibles maneras de enviar y recibir datos, pues se puede realizar tan recibir como enviar con bits de paridad, de parada y inicio, entre otras. 
+Este protocolo son de los más utilizados en diferentes dispositivos como el CP210x este es un dispositivo de comunicación serial y cuenta con diferentes funciones como el DTR el cual significa que el dato de transmisiónestá listo, quiere decir que se realiza un envío de un dato al sistema con el que se comunica, sin embargo existen difetes dispositivos y difetes modelos de dispositivos con los cuales transmitir informacion, este se escogio puesto que su tamaño y su fácil uso permitió la comunicación serial entre la ESP32 y el Pc
+Se debe tener en cunta en donde se realiza l interfaz gráfica, ya que cada aplicación maneja cierto tioaje de código que puede generar por lemas con esta comunicación, para
 </p >
 
 ## Bibliografia
