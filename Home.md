@@ -1,6 +1,7 @@
-<6# Comunicación serial Protocolo RS-232
+# Comunicación serial Protocolo RS-232
 
 ## Descripción 
+
 <p align="justify">
 En el presente se ve evidenciado el desarollo de la guia uno del laboratorio correspondiente a, "Portocolo de comunicación", la cual planteaba como objetico el desarrollo un protocolo que permitiera la comunicación entre dos sistemas para el intercambio de datos de manera ordenada entre un computador y un sistema embebido, para poder realizar el intercambio de datos desde un microcontrolador a un computador se implementa el protocolo de comunicacion RS-232, por otra parte como sistema embebido se tarbajo el modulo ESP32 y para la visualizacionde datos en el computador se implemento una interfaz grafica realizada en Matlab. 
 Para la parte de adquisicion de datos se implemento el uso de tres sensores analogicos, un sensor de posición "potenciometro", un sensor de distancia "sensor ultrasonico" y un sensor de temperatura "sensor LM35", los cuales envian las lecturas relizadas al embebido (ESP32) y estas son procesadas, y por ultimo en la ingterfaz grafica se evidencia tanto el valor de lectura promedio de una muestra de datos segun el sensor, en un valor fijo, como el comportamiento del sensor, es decir la varioacion de lecturas en un determinasdo instangte de tiempo mediante graficas.  
@@ -67,6 +68,14 @@ La transmision de datos sepuede realizar por medios alambricos como por medios g
             esta entre 1 a 10 GHz. siendo direccional y logrando una 
            velocidad de transmision del orden de 10 Mbps.
       </ol>
+</ol>
+La transmision de los datos puede realizarse de manera paralela o en serie. 
+
+<ol>
+<li>Transmision paralela</li>
+     El envio de datos de realiza de byte en byte, sobre un minimo de 8 
+     lineas paralelas a travez de una interfaz paralela.
+<li>Transmision en serie</li>
 </ol>
 </p>
 
