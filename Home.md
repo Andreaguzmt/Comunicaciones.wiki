@@ -145,19 +145,6 @@ Un ejemplo de transmisión semiduplex es la señal que se envía de una estació
 </ol> 
 </p >
 
-
-### Sitema embebido
-<p align="justify">
-</p >
-
-### Matlab
-<p align="justify">
-</p >
-
-### Sensores analogicos
-<p align="justify">
-</p >
-
 ## Resultados
 <p align="justify">
 Se implementa la conexion y construccion fisica del sistema de adquisicion el cual cuenta conlos sensores de posicion, temperatura y humedad, como se ve acontinuacion.
