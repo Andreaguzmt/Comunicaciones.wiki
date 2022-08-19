@@ -49,12 +49,23 @@ La transmision de datos sepuede realizar por medios alambricos como por medios g
           Empleado en redes de area local, para la transmision de latga 
           distancia del sistema telefonico.
       <li>Fibra óptica</li>
-
+          "Cormado por tres secciones concentricas, a del centro posee 
+           una o más hebras de cristal o plástico, la del medio tiene 
+           propiedades diferentes a la del centro y la más exterior es 
+           de un material opaco o resistente."[6]
+           Compuesto de una fuente lumisoca micromatica y un fotodiodo 
+           el cual recontruye la señal electrica. 
      </ol>
   <li>Medios alambricos</li>
      <ol>
-       <li>Radioenlaces/li>
+       <li>Radioenlaces VHF y UHF </li>
+           Cubre una banda entre 55 a 550 MHz, es omnidirecciones y 
+           tienen un alacance de una centena de kilometro, y su 
+           velocidad puede alcansar hats 9600 bps.
        <li>Microondas</li>
+           Permite trnaferencias terrestres y satelitales, su frecuencia 
+            esta entre 1 a 10 GHz. siendo direccional y logrando una 
+           velocidad de transmision del orden de 10 Mbps.
       </ol>
 </ol>
 </p>
