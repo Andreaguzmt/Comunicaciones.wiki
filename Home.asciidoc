@@ -35,9 +35,21 @@ La transmision de datos es el procesamiento de informacion la cual se puede tran
 
 El proceso de transferiri datos se realiza paar obtener ventajas en la transmision de informacion como la reduccion en el tiempo y esfuerzo de transmisión, el aumento de la velocidad de entrega de los datos, la disminucion de gastos de operación y el aumento tanto de la calidad, como de la cantidad y capacidad de tranmision de los datos.
 
+La transmision de datos sepuede realizar por medios alambricos como por medios guiados (cables o alambres).
 
-
-
+<ol>
+  <li>Medios Guiados</li>
+     <ol>
+      <li>Pares trenzados</li>
+      <li>Cable coaxial</li>
+      <li>Fibra óptica</li>
+     </ol>
+  <li>Medios alambricos</li>
+     <ol>
+       <li>Radioenlaces/li>
+       <li>Microondas</li>
+      </ol>
+</ol>
 </p>
 
 ### Protocolos de comunicación
