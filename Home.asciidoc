@@ -31,6 +31,12 @@ Para la implementacion final se tuvo en cuanta el siguiente diagrama de cinexion
 
 ### Transmision de datos.
 <p align="justify">
+La transmision de datos es el procesamiento de informacion la cual se puede transferir entre dos o mas puntos[6], esta informacion puede ser representada mediante una señal de tension electrica, ondas radioelectricas, infrarojos, signos electromagneticos entre otros, este proceso es el envio y recepcion de datos entre varios puntos, siendo afectada este proceso por el bando de banda de transmision, los cables utilizados o el espectro electromagnético, para el proceso de transmision de datos se tienen tres formas de comunicacion, Símplex, Dúplex o semi-dúplex y Full dúplex.[6]
+
+El proceso de transferiri datos se realiza paar obtener ventajas en la transmision de informacion como la reduccion en el tiempo y esfuerzo de transmisión, el aumento de la velocidad de entrega de los datos, la disminucion de gastos de operación y el aumento tanto de la calidad, como de la cantidad y capacidad de tranmision de los datos.
+
+
+
 
 </p>
 
