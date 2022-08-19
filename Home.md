@@ -147,9 +147,8 @@ Un ejemplo de transmisión semiduplex es la señal que se envía de una estació
 
 ## Resultados
 <p align="justify">
-Se implementa la conexion y construccion fisica del sistema de adquisicion el cual cuenta conlos sensores de posicion, temperatura y humedad, como se ve acontinuacion.
+Inicialmente se realiza la contruccion fisica del sistema descrito anteriormente para la adquission de las señales de cada sensor, y poder realizar el envio mediante un conctor RS-232
 
-Se utiliza un conector RS-232 tipo usb para la comunicacion serial, la cual permite la adquisicion de los datos utlizados, el microcontrolador se configura para la adquisicion de los datos, los cuales son 
 </p >
 
 ## Conclusiones
