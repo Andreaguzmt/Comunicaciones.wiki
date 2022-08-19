@@ -157,10 +157,8 @@ La programacion de adquisicion de los datos es realizada en arduino, establecine
 
 <center>
 <a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/6043871345420241142174a0f0feffc3d57dbc85/appScreenshot.png" height="350" width="450" ></a>
-</center>
 
-<center>
-<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/6043871345420241142174a0f0feffc3d57dbc85/WhatsApp%20Image%202022-08-19%20at%2012.17.33%20PM.jpeg" height="350" width="550" ></a>
+<img src="https://github.com/Andreaguzmt/Comunicaciones/blob/6043871345420241142174a0f0feffc3d57dbc85/WhatsApp%20Image%202022-08-19%20at%2012.17.33%20PM.jpeg" height="350" width="550" ></a>
 </center>
 
 
