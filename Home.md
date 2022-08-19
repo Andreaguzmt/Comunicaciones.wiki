@@ -150,30 +150,22 @@ Un ejemplo de transmisión semiduplex es la señal que se envía de una estació
 Inicialmente se realiza la contruccion fisica del sistema descrito anteriormente para la adquiicion de las señales de cada sensor, y poder realizar el envio mediante un conctor RS-232
 
 <center>
-<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/cbc78598ea09fb3c8ff330f0e9334b635e67863c/WhatsApp%20Image%202022-08-19%20at%2012.14.12%20PM.jpeg" height="150" width="250"></a>
+<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/cbc78598ea09fb3c8ff330f0e9334b635e67863c/WhatsApp%20Image%202022-08-19%20at%2012.14.12%20PM.jpeg" height="900" width="360" ></a>
 </center>
 
 La programacion de adquisicion de los datos es realizada en arduino, establecinedo una velocidad de trabajo de 9600, este programa recibe una señal desde matlab, la cual especifica conque sensor se quiere trabajar, esta señal es enviada al seleccionar algunos de los botones en la interfaz grafica, el caracter enviado por el programa es de tipo char, este realiza una comparartiva en el microcontrolador y realiza la visualizacion de 1000 muestras en la interfaz grafica. 
 
 <center>
-<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/0939c345e7eeeb232f141c3ab1cf437522993835/arduino.png" ></a>
-</center>
-
-La recepcion de este caracter realiza la adquisicion de datos, y envia los datos hacia matlab, matlab realiza la visuali de 1000 muestras en una grafica de tiempo real hasta alcanzar esta cantidad de datos. 
-
-La interfaz grafica se realiza en matlab, esta envia caracteres para la que la esp32 pueda enviar los datos adquiridos de los sensores para su graficacion, esta se visualiza de la siguiente manera. 
-
-<center>
-<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/0939c345e7eeeb232f141c3ab1cf437522993835/arduino.png" ></a>
+<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/cbc78598ea09fb3c8ff330f0e9334b635e67863c/WhatsApp%20Image%202022-08-19%20at%2012.14.12%20PM.jpeg" height="900" width="360" ></a>
 </center>
 
 </p >
 
 ## Conclusiones
 <p align="justify">
-El protocolo RS232 es uno de los protocolos más ulties para comunicación seríal de diferentes dispositivos pues este permite transmisión de datos tipo duplex,y diferentes configuraciones como la velocidad de envío de datos y las posibles maneras de enviar y recibir datos, pues se puede realizar tan recibir como enviar con bits de paridad, de parada y inicio, entre otras. 
-Este protocolo son de los más utilizados en diferentes dispositivos como el CP210x este es un dispositivo de comunicación serial y cuenta con diferentes funciones como el DTR el cual significa que el dato de transmisiónestá listo, quiere decir que se realiza un envío de un dato al sistema con el que se comunica, sin embargo existen difetes dispositivos y difetes modelos de dispositivos con los cuales transmitir informacion, este se escogio puesto que su tamaño y su fácil uso permitió la comunicación serial entre la ESP32 y el Pc
-Se debe tener en cunta en donde se realiza l interfaz gráfica, ya que cada aplicación maneja cierto tioaje de código que puede generar por lemas con esta comunicación, para
+El protocolo RS232 es uno de los protocolos más ulties para comunicación seríal de diferentes dispositivos pues este permite transmisión de datos tipo serial,y diferentes configuraciones como la velocidad de envío de datos y las posibles maneras de enviar y recibir datos, pues se puede realizar tan recibir como enviar con bits de paridad, de parada y inicio, entre otras. 
+Este protocolo son de los más utilizados en diferentes dispositivos como el CP210x este es un dispositivo de comunicación serial y cuenta con diferentes funciones como el DTR el cual significa que el dato de transmisiónestá listo, quiere decir que se realiza un envío de un dato al sistema con el que se comunica, sin embargo existen difetes dispositivos y difetes modelos de dispositivos con los cuales transmitir informacion, este se escogio puesto que su tamaño y su fácil uso permitió la comunicación serial entre la ESP32 y el PC. 
+Se debe tener en cunta en donde se realiza la interfaz gráfica, ya que cada aplicación maneja cierto tipo de tipaje de código que puede generar problemas con esta comunicación serial, para este laboratorio se realizó en matlab y se presentaron inconvenientes con la comunicación serial pues antes se realizó con la STM para posterior implementar la ESP32
 </p >
 
 ## Bibliografia
