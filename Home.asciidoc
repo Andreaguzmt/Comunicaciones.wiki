@@ -41,8 +41,15 @@ La transmision de datos sepuede realizar por medios alambricos como por medios g
   <li>Medios Guiados</li>
      <ol>
       <li>Pares trenzados</li>
+          Fue formado por dos alambres de bronce, entrelazados formando 
+          un helicoided. Este modelo tiene una ventaja para reducir el 
+          ruido eléctrico, este cable se puede usar tanto para 
+          transferir de manera digital o analoga.[6]
       <li>Cable coaxial</li>
+          Empleado en redes de area local, para la transmision de latga 
+          distancia del sistema telefonico.
       <li>Fibra óptica</li>
+
      </ol>
   <li>Medios alambricos</li>
      <ol>
