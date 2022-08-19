@@ -1,4 +1,4 @@
-# Comunicación serial Protocolo RS-232
+<6# Comunicación serial Protocolo RS-232
 
 ## Descripción 
 <p align="justify">
