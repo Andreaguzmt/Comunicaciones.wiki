@@ -161,6 +161,12 @@ La programacion de adquisicion de los datos es realizada en arduino, establecine
 <img src="https://github.com/Andreaguzmt/Comunicaciones/blob/6043871345420241142174a0f0feffc3d57dbc85/WhatsApp%20Image%202022-08-19%20at%2012.17.33%20PM.jpeg" height="350" width="550" ></a>
 </center>
 
+Para la comunicacion entre el microcontrolador y la interfaz grafica se utilia la funcion serial, en matlab, para la adquisisconde los datos, en la interfaz grafica tambien se especifica la velocidad de trabajo para que la comunicacion entre receptor y emisor sea correcta.
+
+<center>
+<img src="https://github.com/Andreaguzmt/Comunicaciones/blob/6043871345420241142174a0f0feffc3d57dbc85/WhatsApp%20Image%202022-08-19%20at%2012.17.33%20PM.jpeg" height="350" width="550" ></a>
+</center>
+
 
 </p >
 
