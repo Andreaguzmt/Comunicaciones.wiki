@@ -164,7 +164,19 @@ La programacion de adquisicion de los datos es realizada en arduino, establecine
 Para la comunicacion entre el microcontrolador y la interfaz grafica se utilia la funcion serial, en matlab, para la adquisisconde los datos, en la interfaz grafica tambien se especifica la velocidad de trabajo para que la comunicacion entre receptor y emisor sea correcta.
 
 <center>
-<img src="https://github.com/Andreaguzmt/Comunicaciones/blob/6043871345420241142174a0f0feffc3d57dbc85/WhatsApp%20Image%202022-08-19%20at%2012.17.33%20PM.jpeg" height="350" width="550" ></a>
+<img src="https://github.com/Andreaguzmt/Comunicaciones/blob/d72429944e5fb878d90cea2d2b81eb0a75d95e89/comunicacion.png" height="350" width="550" ></a>
+</center>
+
+<center>
+<img src="https://github.com/Andreaguzmt/Comunicaciones/blob/d72429944e5fb878d90cea2d2b81eb0a75d95e89/sensor.png" height="350" width="550" ></a>
+</center>
+
+<center>
+<img src="https://github.com/Andreaguzmt/Comunicaciones/blob/d72429944e5fb878d90cea2d2b81eb0a75d95e89/graficacion_total.png" height="350" width="550" ></a>
+</center>
+
+<center>
+<img src="https://github.com/Andreaguzmt/Comunicaciones/blob/d72429944e5fb878d90cea2d2b81eb0a75d95e89/fin.png" height="350" width="550" ></a>
 </center>
 
 
@@ -189,6 +201,3 @@ Se debe tener en cunta en donde se realiza la interfaz gráfica, ya que cada apl
 <p>[5] <span itemprop="publisher"> Cisco </span>. <cite itemprop="name"> Transmisión de datos en la red </cite>. http://www.cca.org.mx/profesores/abc/pdfs/cisco/cisco_0.pdf </p>
 
 <p>[6] <span itemprop="publisher"> Definición </span> <cite itemprop="name">Transmision de datos. </cite>. https://definicion.xyz/transmision-de-datos/ </p>
-
-<p>[5] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
-<p>[5] <span itemprop="publisher"> </span>, <time itemprop="datePublished"> </time>. <cite itemprop="name"> </cite>. </p>
