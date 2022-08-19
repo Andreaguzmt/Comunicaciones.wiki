@@ -12,7 +12,7 @@ A continuacion se encuantra el esquematico fisico implementado para el la comuni
 </p>
 
 <center>
-<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/296912ac2ea838d9c28857eae6e559f2e6cd3734/esquematico.jpg" height="900" width="360" ></a>
+<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/681a7f7a08cf4cd7bc3cfc560944ea2ccff1352d/esquematicomontaje.jpg" height="900" width="360" ></a>
 </center>
 
 <p align="justify">
