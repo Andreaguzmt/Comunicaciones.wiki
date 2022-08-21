@@ -172,7 +172,13 @@ Acontinuacion se evidencia parte de codigo respecto a los botones de graficacion
 <img src="https://github.com/Andreaguzmt/Comunicaciones/blob/d72429944e5fb878d90cea2d2b81eb0a75d95e89/sensor.png"  ></a>
 </center>
 
-Para la graficacion de los fenomenos en simultaneo se realiza un codigo en matlab enun archivo diferente, puesto que la graficacion enconjunto de las diferentes señales sufre algunas interferencias al realizarlo en conjunto mediante la interfaz grafica. En la presente se evidencia el sensado de los diferentes fenomenos medidos, al ser estos de diferentes magnitudes se decide realizar una relacion entre los valores de voltaje dados por los sensores a travez del tiempo, durante la toma de 1000 muestras para no prolongra mucho la graficación de estas.
+Para la graficacion de los fenomenos en simultaneo se realiza un codigo en matlab enun archivo diferente, puesto que la graficacion enconjunto de las diferentes señales sufre algunas interferencias al realizarlo en conjunto mediante la interfaz grafica. En la presente se evidencia el sensado de los diferentes fenomenos medidos, al ser estos de diferentes magnitudes se decide realizar una relacion entre los valores de voltaje dados por los sensores a travez del tiempo, durante la toma de 1000 muestras para no prolongra mucho la graficación de estas. La grafica azul corresponde al sensor de temperatura, la naranja al sensor de humedad y la roja al sensor de posición potenciometro.
+
+Acontinuacion se ve tanto la grafica que es obtenida en la implementacion del la lectura como la seccion de codigo implementada.
+
+<center>
+<img src="" ></a>
+</center>
 
 <center>
 <img src="https://github.com/Andreaguzmt/Comunicaciones/blob/4c3936e43e3eca7e50e20651efbb24cc4391ae71/WhatsApp%20Image%202022-08-19%20at%201.23.57%20PM.jpeg" ></a>
