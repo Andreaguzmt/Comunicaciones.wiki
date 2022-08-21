@@ -181,7 +181,7 @@ Acontinuacion se ve tanto la grafica que es obtenida en la implementacion del la
 </center>
 
 <center>
-<img src="https://github.com/Andreaguzmt/Comunicaciones/blob/4c3936e43e3eca7e50e20651efbb24cc4391ae71/WhatsApp%20Image%202022-08-19%20at%201.23.57%20PM.jpeg" height="450" width="650"></a>
+<img src="https://github.com/Andreaguzmt/Comunicaciones/blob/4c3936e43e3eca7e50e20651efbb24cc4391ae71/WhatsApp%20Image%202022-08-19%20at%201.23.57%20PM.jpeg" height="350" width="550"></a>
 </center>
 
 Por ulitmo se tienen la desconexion entre la comunicacion entre la interfaz grafica y el microcontrolador, esto mediante el uso de un boton en la interfaz grafica.
