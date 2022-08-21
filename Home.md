@@ -177,11 +177,11 @@ Para la graficacion de los fenomenos en simultaneo se realiza un codigo en matla
 Acontinuacion se ve tanto la grafica que es obtenida en la implementacion del la lectura como la seccion de codigo implementada.
 
 <center>
-<img src="" ></a>
+<img src="https://github.com/Andreaguzmt/Comunicaciones/blob/cb3a738318b24b1d0b8c756a25c4846dbc177ca3/graficas_simul.png" ></a>
 </center>
 
 <center>
-<img src="https://github.com/Andreaguzmt/Comunicaciones/blob/4c3936e43e3eca7e50e20651efbb24cc4391ae71/WhatsApp%20Image%202022-08-19%20at%201.23.57%20PM.jpeg" ></a>
+<img src="https://github.com/Andreaguzmt/Comunicaciones/blob/4c3936e43e3eca7e50e20651efbb24cc4391ae71/WhatsApp%20Image%202022-08-19%20at%201.23.57%20PM.jpeg" height="450" width="650"></a>
 </center>
 
 Por ulitmo se tienen la desconexion entre la comunicacion entre la interfaz grafica y el microcontrolador, esto mediante el uso de un boton en la interfaz grafica.
