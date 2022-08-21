@@ -167,16 +167,20 @@ Para la comunicacion entre el microcontrolador y la interfaz grafica se utilia l
 <img src="https://github.com/Andreaguzmt/Comunicaciones/blob/d72429944e5fb878d90cea2d2b81eb0a75d95e89/comunicacion.png" height="350" width="550" ></a>
 </center>
 
+Acontinuacion se evidencia parte de codigo respecto a los botones de graficacion del comportamiento de los sensores, con su linealizacion, para poder realizar correctamente el analisis de las respuestas de las dierentes magnitudes que se estan midiendo. 
 <center>
 <img src="https://github.com/Andreaguzmt/Comunicaciones/blob/d72429944e5fb878d90cea2d2b81eb0a75d95e89/sensor.png" height="350" width="550" ></a>
 </center>
 
-<center>
-<img src="https://github.com/Andreaguzmt/Comunicaciones/blob/d72429944e5fb878d90cea2d2b81eb0a75d95e89/graficacion_total.png" height="350" width="550" ></a>
-</center>
+Para la graficacion de los fenomenos en simultaneo se realiza un codigo en matlab enun archivo diferente, puesto que la graficacion enconjunto de las diferentes señales sufre algunas interferencias al realizarlo en conjunto mediante la interfaz grafica. En la presente se evidencia el sensado de los diferentes fenomenos medidos, al ser estos de diferentes magnitudes se decide realizar una relacion entre los valores de voltaje dados por los sensores a travez del tiempo, durante la toma de 1000 muestras para no prolongra mucho la graficación de estas.
 
 <center>
-<img src="https://github.com/Andreaguzmt/Comunicaciones/blob/d72429944e5fb878d90cea2d2b81eb0a75d95e89/fin.png" height="350" width="550" ></a>
+<img src="" height="350" width="550" ></a>
+</center>
+
+
+<center>
+<img src="https://github.com/Andreaguzmt/Comunicaciones/blob/d72429944e5fb878d90cea2d2b81eb0a75d95e89/fin.png" height="350" width="350" ></a>
 </center>
 
 
