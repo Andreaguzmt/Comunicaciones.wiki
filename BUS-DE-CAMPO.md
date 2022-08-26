@@ -97,9 +97,28 @@ Este permite la conectar al mismo bus varios dispositivos, eliminiando la necesi
   </tbody>
 </table>
 
+En una red Modbus RS - 485 l acomunicacion inicio al momento que es dispositivo maestro envia una consulta a un esclavo conectado. el esclavo siempre esta monitoreando la red en busca de otra consulya dirigia especificamente a el. Al recibir una consulta, este realiza una accion o responde al maestro, las consultas solo las inicia el dispositivo maestro.  
 
+El protocolo Modbus ofrece al maestro la opción de enviar mensajes a dispositivos esclavos específicos o comunicarse con todos los esclavos simultáneamente. Esto se consigue utilizando una dirección especial de "Transmisión".
+
+A cada dispositivo esclavo conectado al bus RS485 en paralelo se le asigna un ID de esclavo Modbus único. Toda la comunicación Modbus comienza con el envío de la ID del esclavo, ya sea para alertar al dispositivo esclavo que acepte una consulta o para informar al maestro qué dispositivo envió la respuesta.
 
 ### I2C
+Protocolo de comunicacion serial el cual define la trama de datos y las conexiones fisicas para tranferir bits entre dos dispositivos digitale. El puerto incluye dos cables de comunicacion SDA y SCL. Este permite concetar 127 dispositivos esclavos con las dos lineas, con velocidades hasta 100, 400 y 1000 Kbits/s.
+
+Los mensajes enviados incluyen tanto el byte de informacion, como una direccion del registro y del sensor. 
+
+
+Bits Trama de dato.
+<Inicio ó Start – S
+Parada – P
+Confirmación – ACK
+NoConfirmación – NACK
+Lectura-/Escritura – L/W
+7 bits para la dirección del dispositivo esclavo/maestro
+8 bits de dirección ( para algunos sensores pueden ser 16 bits)
+8 bits de datos
+
 ### Bluetooth.
 ### Resistencia Shunt.
 ### Incertidumbre de medida.
