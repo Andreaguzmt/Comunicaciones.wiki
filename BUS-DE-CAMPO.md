@@ -5,11 +5,14 @@ A continuación, se evidencia el desarrollo de practica de laboratorio numero do
 ## Esquematico.
 
 ## Materiales.
-<ol>
-<li> 
-<li>
-<li>
-<li>
+<ol> 
+<li> Microcontroladores esp32
+<li> Resistencia shunt
+<li> Motorreductor amarillo
+<li> Pantalla LCD 16X2 con I2C
+<li> Fuente de voltaje
+<li> Enconder rotativo
+<li> Modulo rs485
 </ol>
 
 ## Conceptos.
