@@ -4,10 +4,10 @@ A continuación, se evidencia el desarrollo de practica de laboratorio numero do
 ## Esquematico.
 
 ## Materiales.
-<ol>
-<li> 
-<li>
-<li>
+<ol> 
+<li> Microcontrolador esp32
+<li> Resistencia shunt
+<li> Motorreductor amarillo
 <li>
 </ol>
 
