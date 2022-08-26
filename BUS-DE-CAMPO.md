@@ -28,7 +28,7 @@ Las ventajas de la atecnologia de Fieldbus son:
 <li>Facilidad de extensión de la red, por lo que es más sencillo incluir nuevos sensores/actuadores.
 </ol>
 
-####Tipos de buses. 
+### _Tipos de buses. _
 <ol>
 <li>Buses de direcciones: Vinculacion entre el bloque de control y el CPU, para la colocacion de los datos durante el procesomde computo.
 
@@ -36,6 +36,31 @@ Las ventajas de la atecnologia de Fieldbus son:
 </ol>
 
 ### RS-485
+Estandar de transmision de datos serie utilizado en instalaciones industriales, este estandar utliza ususlamente protocolo Modbus. este se comunica mediante la transmision de caracteres ASCII. Este es implementado para comunicacion de datos serie. 
+
+Este permite la conectar al mismo bus varios dispositivos, eliminiando la necesidad de tener varias interfaces al consultar varios dispositivos. Este es conectado directamente al puerto USB, eliminando la necesidad de utilizar más componentes adicionales. 
+
+Tabla de caracteristicas del protocolo RS-485:
+<table>
+  <caption>Ejemplo de tabla</caption>
+  <tbody>
+    <tr>
+      <td></td>
+      <th>A</th>
+      <th>B</th>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>A1</td>
+      <td>B1</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>A2</td>
+      <td>B2</td>
+    </tr>
+  </tbody>
+</table>
 
 ### I2C
 ### Bluetooth.
