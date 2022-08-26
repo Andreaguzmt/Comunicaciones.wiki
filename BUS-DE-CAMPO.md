@@ -95,6 +95,7 @@ Este permite la conectar al mismo bus varios dispositivos, eliminiando la necesi
 </table>
 
 
+
 ### I2C
 ### Bluetooth.
 ### Resistencia Shunt.
