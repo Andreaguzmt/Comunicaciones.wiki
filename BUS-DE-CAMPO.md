@@ -40,24 +40,56 @@ Estandar de transmision de datos serie utilizado en instalaciones industriales, 
 
 Este permite la conectar al mismo bus varios dispositivos, eliminiando la necesidad de tener varias interfaces al consultar varios dispositivos. Este es conectado directamente al puerto USB, eliminando la necesidad de utilizar más componentes adicionales. 
 
-Tabla de caracteristicas del protocolo RS-485:
 <table>
-  <caption>Ejemplo de tabla</caption>
+  <caption>Tabla de caracteristicas del protocolo RS-485</caption>
   <tbody>
     <tr>
-      <td></td>
-      <th>A</th>
-      <th>B</th>
+      <td>Parametro</td>
+      <th></th>
     </tr>
     <tr>
-      <th>1</th>
-      <td>A1</td>
-      <td>B1</td>
+      <th>Modo de operación.</th>
+      <td>Diferencial.</td>
     </tr>
     <tr>
-      <th>2</th>
-      <td>A2</td>
-      <td>B2</td>
+      <th>Numero de controladores y receptores</th>
+      <td>32 Controladores y 32 receptores </td>
+    </tr>
+    <tr>
+      <th>Longitud máxima del cable (Metros)</th>
+      <td>1200</td>
+    </tr>
+    <tr>
+      <th>Velocidad máxima de datos (Baudios)</th>
+      <td>10 M</td>
+    </tr>
+    <tr>
+      <th>Voltaje máximo de modo común (Voltios)</th>
+      <td>12 to -7</td>
+    </tr>
+    <tr>
+      <th>Niveles Mínimos de Salida del Controlador (Cargado)</th>
+      <td>+/- 1.5</td>
+    </tr>
+    <tr>
+      <th>Niveles Mínimos de Salida del Controlador (Descargado)</th>
+      <td>+/- 6</td>
+    </tr>
+    <tr>
+      <th>Carga del Controlador (Ohmios)</th>
+      <td>60 (min)</td>
+    </tr>
+    <tr>
+      <th>Límite de corriente de cortocircuito de Salida del Controlador (mA)</th>
+      <td>150 to Gnd, 250 to -7 or 12 V</td>
+    </tr>
+    <tr>
+      <th>Resistencia mínima de entrada del receptor (kohms)</th>
+      <td>12</td>
+    </tr>
+    <tr>
+      <th>Sensibilidad del receptor</th>
+      <td>+/- 200mv</td>
     </tr>
   </tbody>
 </table>
