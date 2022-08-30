@@ -120,9 +120,11 @@ Lectura-/Escritura – L/W
 8 bits de datos
 
 ### Bluetooth.
+esta palabra define una tecnología de red inalámbrica desarrollada por el instituto de electrónica y ingenieros eléctricos estadounidense como estándar industrial para conexiones sin cableado, esta sirve en aplicaciones de transmisión de voz y datos punto a punto, el objetivo de esta reemplazar los cables, esta tecnología trabaja en ancho de banda entre 2400GHz y 2480GHz. 
 ### Resistencia Shunt.
-### Incertidumbre de medida.
 
+### Incertidumbre de medida.
+Es el parámetro con el cual se identifica la dispersión de los valores censados , es decir que la incertidumbre es el rango donde existe cierta varianza con los valores reales de una medida.
 ## Resultados.
 ## Conclusiones.
 ## Referencias.
