@@ -5,6 +5,7 @@ A continuación, se evidencia el desarrollo de practica de laboratorio numero do
 ## Esquemático.
 ![image](https://user-images.githubusercontent.com/70450640/187554486-0acc12ee-96ad-43dd-b407-127916659339.png)
 
+Para la correcta comprensión del esquemático de trabajo, cabe resaltar que el sistema de comunicaciones se realizara por medio de dos microcontroladores esp32, con la finalidad de interconectar los sistemas embebidos se aplica un protocolo de comunicación RS485, el cual genera la relación entre el maestro y el esclavo, para este caso el maestro debe realizar las siguientes acciones, la primera de ellas es tomar el dato de la corriente del motor por medio de unas resistencias que reemplazan a la resistencia Shunt, ya que esta solo se encuentra a nivel industrial,
 
 ## Materiales.
 <ol> 
