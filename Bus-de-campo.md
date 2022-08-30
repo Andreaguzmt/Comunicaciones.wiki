@@ -120,11 +120,19 @@ Lectura-/Escritura – L/W
 8 bits de datos
 
 ### Bluetooth.
-esta palabra define una tecnología de red inalámbrica desarrollada por el instituto de electrónica y ingenieros eléctricos estadounidense como estándar industrial para conexiones sin cableado, esta sirve en aplicaciones de transmisión de voz y datos punto a punto, el objetivo de esta reemplazar los cables, esta tecnología trabaja en ancho de banda entre 2400GHz y 2480GHz. 
+Esta palabra define una tecnología de red inalámbrica desarrollada por el instituto de electrónica y ingenieros eléctricos estadounidense como estándar industrial para conexiones sin cableado, esta sirve en aplicaciones de transmisión de voz y datos punto a punto, el objetivo de esta reemplazar los cables, esta tecnología trabaja en ancho de banda entre 2400GHz y 2480GHz.
+esta tecnología de comunicación se puede operar en ordenadores , dispositivos móviles, salidas de audio, manos libres, domótica, videoconsolas, tecnología medica e industrial, el bluetooth cuenta con diferentes versiones las cuales se caracterizan por mayor alcance, transmisión de datos, funciones y aplicaciones:
+
 ### Resistencia Shunt.
 
 ### Incertidumbre de medida.
 Es el parámetro con el cual se identifica la dispersión de los valores censados , es decir que la incertidumbre es el rango donde existe cierta varianza con los valores reales de una medida.
+Esta se puede clasificar en dos tipos de incertidumbre:
+Incertidumbre tipo A:
+Esta se relaciona a la dispersión de los datos evaluados por métodos estadísticos.
+Incertidumbre tipo B:
+Esta se relaciona a la dispersión de los datos evaluados por métodos diferentes métodos como lo puede ser las variables obtenidas por un sensor entre otras
 ## Resultados.
+Se empezara describiendo el código generado por Matlab para el muestreo de una señal sinusoidal la cual es generada por código y se muestrea en el dominio discreto del tiempo, en donde se logra modificar la frecuencia de la señal y la demuestro, también las características de la señal a muestrear y la resolución del mismo.
 ## Conclusiones.
 ## Referencias.
