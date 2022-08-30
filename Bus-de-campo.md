@@ -2,7 +2,7 @@
 
 A continuación, se evidencia el desarrollo de practica de laboratorio numero dos, la cual corresponde a Buses de campo, la cual se plantea el reconocimiento tanto del funcionamiento como de la aplicación de buses de campo, así como la diferenciación de las pérdidas de diferentes mediciones realizadas mediante diferentes medios de transmisión y por ultimo el diseño de protocolos de comunicación a nivel de campo. La creación de estas redes a nivel de campo se realiza con la utilización de protocolos como RS-485 el cual va transmitiendo los datos entre los diferentes embebidos que están interactuando en el intercambio de datos, además de la utilización de bluetooth para visualizar los datos obtenidos de los sensores, enviadas al maestro por medio de los diferentes protocolos de comunicación. Las mediciones realizadas son respecto a la corriente eléctrica  de un motor DC el cual se encuentra operando  sin carga, las corrientes obtenidas son medidas mediante una resistencia shunt, los valores también serán visualizados en un display el cual esta conectado por medio de protocolo I2C. 
 
-## Esquematico.
+## Esquemático.
 
 ## Materiales.
 <ol> 
@@ -17,14 +17,14 @@ A continuación, se evidencia el desarrollo de practica de laboratorio numero do
 
 ## Conceptos.
 ### Buses de campo "Fieldbus".
-El campo es el area donde se localizan las maquinas y transmisores, al igual que sensores y actuadores, entonces, el Fieldbus se refiere a la tecnom¿logia de comunicacioni y protocolos usados en automatizacion y control de procesos.  Consiste en un sistema de buse los cuales conectan sensores y actuadores en un controlador, para el intercambio de información, de tal forma que la informacion brindad por los sensores y actuadores pueda recorrer todo el sistema de informacion de toda la planta. La mayoria de los buses de campo se basan en el metodo de esclavo-maestro.  
+El campo es el área donde se localizan las maquinas y transmisores, al igual que sensores y actuadores, entonces, el Fieldbus se refiere a la tecnología de comunicación y protocolos usados en automatización y control de procesos.  Consiste en un sistema de bus los cuales conectan sensores y actuadores en un controlador, para el intercambio de información, de tal forma que la informacion brindad por los sensores y actuadores pueda recorrer todo el sistema de informacion de toda la planta. La mayoría de los buses de campo se basan en el método de esclavo-maestro.  
 
 Los Fieldbus deben cumplir ciertos requerimientos, tanto de modularidad, seguridad, resistencia (respecto a interferencias), facilidad de instalación mantenimiento y programación. 
 
-Las ventajas de la atecnologia de Fieldbus son:
+Las ventajas de la tecnología de Fieldbus son:
 <ol>
-<li> Menor es el esfuerzo de instalación. (Armarios de control pequeños y simplificados, ademas de la disminucion del uso de cable).
-<li>Resolucion de incidencias sencilla en caso de fallo. 
+<li> Menor es el esfuerzo de instalación. (Armarios de control pequeños y simplificados, además de la disminución del uso de cable).
+<li>Resolución de incidencias sencilla en caso de fallo. 
 <li>Un cable para señales digitales ó binarias y analógicas.
 <li>Protección contra interferencias 
 <li>Protección contra interferencias 
@@ -33,13 +33,13 @@ Las ventajas de la atecnologia de Fieldbus son:
 
 ### _Tipos de buses. _
 <ol>
-<li>Buses de direcciones: Vinculacion entre el bloque de control y el CPU, para la colocacion de los datos durante el procesomde computo.
+<li>Buses de direcciones: Vinculación entre el bloque de control y el CPU, para la colocación de los datos durante el proceso de computo.
 
-<li>Buses de control:Transporta los datos de las operacionde que se estan realizando.
+<li>Buses de control: Transporta los datos de las operaciones que se están realizando.
 </ol>
 
 ### RS-485
-Estandar de transmision de datos serie utilizado en instalaciones industriales, este estandar utliza ususlamente protocolo Modbus. este se comunica mediante la transmision de caracteres ASCII. Este es implementado para comunicacion de datos serie. 
+Estándar de transmisión de datos serie utilizado en instalaciones industriales, este estándar utiliza usualmente protocolo Modbus. este se comunica mediante la transmisión de caracteres ASCII. Este es implementado para comunicación de datos serie. 
 
 Este permite la conectar al mismo bus varios dispositivos, eliminiando la necesidad de tener varias interfaces al consultar varios dispositivos. Este es conectado directamente al puerto USB, eliminando la necesidad de utilizar más componentes adicionales. 
 
