@@ -128,7 +128,7 @@ esta tecnología de comunicación se puede operar en ordenadores , dispositivos 
 ![image](https://user-images.githubusercontent.com/111143703/187794913-f3276160-7971-4f3d-9a54-77fb9ea03443.png)
 
 ### Resistencia Shunt.
-
+Es una resistencia de la cual se deriva la corriente eléctrica que pasa por ella, es conocida por la precisión y es utilizada para determinar la intensidad de corriente que se genera atravez de esta carga resistiva,para lograr la medición del flujo de la corriente, se utiliza la ley de ohm en donde le voltaje de esta carga sobre el valor de la resistencia shunt es igual a la corriente
 ### Incertidumbre de medida.
 Es el parámetro con el cual se identifica la dispersión de los valores censados , es decir que la incertidumbre es el rango donde existe cierta varianza con los valores reales de una medida.
 Esta se puede clasificar en dos tipos de incertidumbre:
@@ -137,6 +137,5 @@ Esta se relaciona a la dispersión de los datos evaluados por métodos estadíst
 Incertidumbre tipo B:
 Esta se relaciona a la dispersión de los datos evaluados por métodos diferentes métodos como lo puede ser las variables obtenidas por un sensor entre otras
 ## Resultados.
-Se empezara describiendo el código generado por Matlab para el muestreo de una señal sinusoidal la cual es generada por código y se muestrea en el dominio discreto del tiempo, en donde se logra modificar la frecuencia de la señal y la demuestro, también las características de la señal a muestrear y la resolución del mismo.
 ## Conclusiones.
 ## Referencias.
