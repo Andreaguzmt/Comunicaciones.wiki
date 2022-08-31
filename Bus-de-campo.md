@@ -125,6 +125,7 @@ Lectura-/Escritura – L/W
 ### Bluetooth.
 Esta palabra define una tecnología de red inalámbrica desarrollada por el instituto de electrónica y ingenieros eléctricos estadounidense como estándar industrial para conexiones sin cableado, esta sirve en aplicaciones de transmisión de voz y datos punto a punto, el objetivo de esta reemplazar los cables, esta tecnología trabaja en ancho de banda entre 2400GHz y 2480GHz.
 esta tecnología de comunicación se puede operar en ordenadores , dispositivos móviles, salidas de audio, manos libres, domótica, videoconsolas, tecnología medica e industrial, el bluetooth cuenta con diferentes versiones las cuales se caracterizan por mayor alcance, transmisión de datos, funciones y aplicaciones:
+![image](https://user-images.githubusercontent.com/111143703/187794913-f3276160-7971-4f3d-9a54-77fb9ea03443.png)
 
 ### Resistencia Shunt.
 
