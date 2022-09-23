@@ -153,10 +153,13 @@ Anteriormente se presenta la Lcd la cual esta comunicada con I2C este protocolo 
 <a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/60ac134806f5367bf6341a0cfb0045c46850a46f/WhatsApp%20Image%202022-09-22%20at%2011.34.23%20PM.jpeg" height="150" width="250" ></a>
 </center>
 
+en la anterior imgane se presenata el montaje realizao para los difertes protocolos de comunicacion  en esta se oberva los proctoclos para maestro y esclavo, elintegrado del protocolo I2C y el motor el cual tiene un encoder rotatico para la medicion de la corriente, para medir la correitne del motoro se utlizo una resitencia demasido pequeña para lograr conseguir el valor original de esta
+
 <center>
 <a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/60ac134806f5367bf6341a0cfb0045c46850a46f/WhatsApp%20Image%202022-09-22%20at%2011.34.24%20PM%20(1).jpeg" height="150" width="250" ></a>
 </center>
 
+Como se observa en el divisor de voltaje se vizsualiza en la LCD la resitencia  entrega una correinte de 0.75 (A) la cual es la misma entragada de la fuente de voltaje utilizada
 
 <center>
 <a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/60ac134806f5367bf6341a0cfb0045c46850a46f/WhatsApp%20Image%202022-09-22%20at%2011.34.24%20PM.jpeg" height="150" width="250" ></a>
