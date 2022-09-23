@@ -176,5 +176,7 @@ Como se observa en el divisor de voltaje se vizsualiza en la LCD la resitencia  
 ## Conclusiones.
 Se puede corroborar que para realizar la transmisión de datos del sistema, este posee en gran medida la referencia especifica por los protocolos de comunicación interconectados de tal forma que el maestro envía la señal cuando esta se encuentra en alto es decir los pulsos generados en los pines de envió están con la salida del GPIO, mientras que el esclavo para la recepción de los mismos tiene este valor en bajo, esta es la principal características de estos sistemas.
 
-El segundo punto a tener
+El segundo punto a tener en cuenta es que el sistema para realizar el envió de datos por parte del maestro se realiza mediante la salida del Tx, y la recepción de datos se realiza para el caso del esclavo mediante el Rx que presenta el esquema físico y a su vez los valores de la corriente.
+
+La transmisión de datos se realiza mediante frames de datos proporcionadas por un ADC para este caso el maestro no solo se puede comunicar con el esclavo sino que a su vez también puede realizar un envió de datos mediante bluethoot.
 ## Referencias.
