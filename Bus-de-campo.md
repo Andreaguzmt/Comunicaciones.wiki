@@ -137,8 +137,32 @@ Esta se relaciona a la dispersión de los datos evaluados por métodos estadíst
 Incertidumbre tipo B:
 Esta se relaciona a la dispersión de los datos evaluados por métodos diferentes métodos como lo puede ser las variables obtenidas por un sensor entre otras
 ## Resultados.
-![image](https://github.com/Andreaguzmt/Comunicaciones/blob/60ac134806f5367bf6341a0cfb0045c46850a46f/WhatsApp%20Image%202022-09-22%20at%2011.34.18%20PM.jpeg )
+<center>
+<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/60ac134806f5367bf6341a0cfb0045c46850a46f/WhatsApp%20Image%202022-09-22%20at%2011.34.18%20PM.jpeg" height="150" width="250" ></a>
+</center>
 
+<center>
+<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/60ac134806f5367bf6341a0cfb0045c46850a46f/WhatsApp%20Image%202022-09-22%20at%2011.34.21%20PM.jpeg" height="150" width="250" ></a>
+</center>
+
+<center>
+<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/60ac134806f5367bf6341a0cfb0045c46850a46f/WhatsApp%20Image%202022-09-22%20at%2011.34.23%20PM.jpeg" height="150" width="250" ></a>
+</center>
+
+<center>
+<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/60ac134806f5367bf6341a0cfb0045c46850a46f/WhatsApp%20Image%202022-09-22%20at%2011.34.24%20PM%20(1).jpeg" height="150" width="250" ></a>
+</center>
+
+<center>
+<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/60ac134806f5367bf6341a0cfb0045c46850a46f/WhatsApp%20Image%202022-09-22%20at%2011.34.24%20PM.jpeg" height="150" width="250" ></a>
+</center>
+
+<center>
+<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/60ac134806f5367bf6341a0cfb0045c46850a46f/WhatsApp%20Image%202022-09-22%20at%2011.34.25%20PM%20(1).jpeg" height="150" width="150" ></a>
+</center>
+
+<center>
+<a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/60ac134806f5367bf6341a0cfb0045c46850a46f/WhatsApp%20Image%202022-09-22%20at%2011.34.25%20PM.jpeg" height="350" width="150" ></a>
 </center>
 ## Conclusiones.
 ## Referencias.
