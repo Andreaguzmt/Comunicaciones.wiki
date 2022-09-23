@@ -174,4 +174,5 @@ Como se observa en el divisor de voltaje se vizsualiza en la LCD la resitencia  
 <a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/60ac134806f5367bf6341a0cfb0045c46850a46f/WhatsApp%20Image%202022-09-22%20at%2011.34.25%20PM.jpeg" height="350" width="150" ></a>
 </center>
 ## Conclusiones.
+
 ## Referencias.
