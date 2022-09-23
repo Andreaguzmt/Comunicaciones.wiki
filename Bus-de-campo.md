@@ -181,4 +181,9 @@ Se puede corroborar que para realizar la transmisión de datos del sistema, este
 El segundo punto a tener en cuenta es que el sistema para realizar el envió de datos por parte del maestro se realiza mediante la salida del Tx, y la recepción de datos se realiza para el caso del esclavo mediante el Rx que presenta el esquema físico y a su vez los valores de la corriente.
 
 La transmisión de datos se realiza mediante frames de datos proporcionadas por un ADC para este caso el maestro no solo se puede comunicar con el esclavo sino que a su vez también puede realizar un envió de datos mediante bluethoot.
+
+Se puede observar que el protocolo no solo puede comunicarse en un sentido, este puede tener dos canales según el tipo de configuración de las salidas del sistema, esto se puede apreciar en gran medida por la comunicación del sistema y como este interactúa con los diferentes nodos que componen el nudo de comunicación
+ 
+Este protocolo a diferencia del RS232 es mas rápido y optima mas el envió y la recepción de datos, para este caso se puede aplicar físicamente y permite una concepción mas amplia de comunicación con mayor numero de caminos en el sistema.
+
 ## Referencias.
