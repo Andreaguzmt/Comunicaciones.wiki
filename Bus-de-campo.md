@@ -174,6 +174,7 @@ Como se observa en el divisor de voltaje se vizsualiza en la LCD la resitencia  
 <a href="url"><img src="https://github.com/Andreaguzmt/Comunicaciones/blob/60ac134806f5367bf6341a0cfb0045c46850a46f/WhatsApp%20Image%202022-09-22%20at%2011.34.25%20PM.jpeg" height="350" width="150" ></a>
 </center>
 ## Conclusiones.
+
 Se puede corroborar que para realizar la transmisión de datos del sistema, este posee en gran medida la referencia especifica por los protocolos de comunicación interconectados de tal forma que el maestro envía la señal cuando esta se encuentra en alto es decir los pulsos generados en los pines de envió están con la salida del GPIO, mientras que el esclavo para la recepción de los mismos tiene este valor en bajo, esta es la principal características de estos sistemas.
 
 El segundo punto a tener en cuenta es que el sistema para realizar el envió de datos por parte del maestro se realiza mediante la salida del Tx, y la recepción de datos se realiza para el caso del esclavo mediante el Rx que presenta el esquema físico y a su vez los valores de la corriente.
