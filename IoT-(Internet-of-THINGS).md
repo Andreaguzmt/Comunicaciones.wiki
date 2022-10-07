@@ -11,7 +11,9 @@ el internet de las coasas tambien esta involucrado industrialemente pues las sol
 
 LoT y edge computing
 Este complemento proporciona una mayor cobertura y potencia informatica , disminuyendo la latencia de comunicacion entre los dispostivos de lot y las redes de Ti centrales que se conectan. 
+
 un modelo de cloud computing se especifica como, los servicios y los recursos informaticos  que estan concentrados en grandes centros de datos, a los cuales acceden los dispostivos de lot en el extremo de una red.
+
 El modelo de edge computing distribuye los recursos informaticos a ese extremo de la red, mientras todos los demas se concentran en la nube. Esta ubiacion especfica ofrece informacion util en  poco tiempo por medio de los datos que requiren accion inmediata. 
 un ejemplo industrial es una contruccion en la cual la empresara maneja su maquina atravez de bluetooh que envia los datos a traves de los telefonos inteligentes de los trabajodores, lo cual permite realizar un seguimiento del uso y la ubicacion del equipo.
 
