@@ -61,8 +61,9 @@ Uno de los componentes más importantes del protocolo MQTT es la definición y t
 * Cabecera fija. Ocupa 2 a 5 bytes, obligatorio. Consta de un código de control, que identifica el tipo de mensaje enviado, y de la longitud del mensaje. La longitud se codifica en 1 a 4 bytes, de los cuales se emplean los 7 primeros bits, y el último es un bit de continuidad.
 * Cabecera variable. Opcional, contiene información adicional que es necesaria en ciertos mensajes o situaciones.
 * Contenido(payload). Es el contenido real del mensaje. Puede tener un máximo de 256 Mb aunque en implementaciones reales el máximo es de 2 a 4 kB.
-> Los tipos de mensajes y códigos de contro para el mortocolo MQTT
 
+- Tipos de mensajes y códigos de control para protocolo MQTT
+![image](https://user-images.githubusercontent.com/110694269/195082365-b2a3d2ce-91ff-407e-9b25-8656f6dbd549.png)
 
 ## LoT y edge computing
 Este complemento proporciona una mayor cobertura y potencia informatica , disminuyendo la latencia de comunicacion entre los dispostivos de lot y las redes de Ti centrales que se conectan. 
