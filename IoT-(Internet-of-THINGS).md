@@ -24,7 +24,7 @@ Para dar desarollo a laguia numero tres de sistema IoT se plantea  un sistema ag
 * Aplicacion de mensajeria Telegram.
 
 # Conceptos
-Internet de las cosas
+## Internet de las cosas
 
 Este es un proceso que permite la comunicacion de dispositivos o elementos elertronicos fisicos, desde domotica, instrumentos de salud, dispositivos medicos, accesorios personales entre otras.
 
@@ -32,7 +32,18 @@ Este termino hace referencia a todo lo que puede trnamisitir y enviar datos atra
 
 el internet de las coasas tambien esta involucrado industrialemente pues las soluciones de loT  para las empresas permiten la mejor de la ciber seguridad, entablando  modelos comerciales mas optimizados entre os clientes y servidores, uno de los retos es intervenr en el porcesamiendo de datos conocidos como BIG DATA al igual que la seguirdad es demasido imporatne por ello se debe tener precaucion a la hora de diseñar estos sistemas 
 
-LoT y edge computing
+### Protocolos de comunicacion IoT
+Para la implementación de IoT  se trabajan diferentes protocolos de comunicación, tales como:
+
+* De acceso de red suponen la capa inferior la cual permite la conexión entre dos máquinas, en la cual entran redes wifi, Ethernet, 3G, 5G entre otras.
+* De transmisión:utilizado para codificar la información que es enviada a través de las redes mencionadas anteriormente. Dentro de estos se encuentran los protocolos IT y OT.
+    - Los protocolos IT transmiten información a internet u otro dispositivo IoT.
+    - Los protocolos oT (industrial) el cual permite la comunicación entre equipos industriales. 
+
+Entre los protocolos de IoT no existe una estandarización, pero si se tienen algunas pautas de forma habitual. Los protocolos de comunicación entre los dispositivos IoT más habituales son, MQTT, CoAP y HTTP. Son altamente flexibles ya que están pensados para transmitir cualquier tipo de información.
+
+
+## LoT y edge computing
 Este complemento proporciona una mayor cobertura y potencia informatica , disminuyendo la latencia de comunicacion entre los dispostivos de lot y las redes de Ti centrales que se conectan. 
 
 un modelo de cloud computing se especifica como, los servicios y los recursos informaticos  que estan concentrados en grandes centros de datos, a los cuales acceden los dispostivos de lot en el extremo de una red.
