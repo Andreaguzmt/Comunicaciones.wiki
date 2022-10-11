@@ -42,6 +42,9 @@ Para la implementación de IoT  se trabajan diferentes protocolos de comunicaci�
 
 Entre los protocolos de IoT no existe una estandarización, pero si se tienen algunas pautas de forma habitual. Los protocolos de comunicación entre los dispositivos IoT más habituales son, MQTT, CoAP y HTTP. Son altamente flexibles ya que están pensados para transmitir cualquier tipo de información.
 
+### MQTT
+MQ Telemetry Transport.
+Sigue un modelo de publicación-suscripción, permitiendo la comunicación entre un gran número de dispositivos. Para su funcionamiento, un servidor central llamado broker se encarga de recibir los mensajes de los dispositivos emisores y distribuirlos entre los receptores. Los mensajes, además, se organizan por etiquetas de forma jerárquica.
 
 ## LoT y edge computing
 Este complemento proporciona una mayor cobertura y potencia informatica , disminuyendo la latencia de comunicacion entre los dispostivos de lot y las redes de Ti centrales que se conectan. 
