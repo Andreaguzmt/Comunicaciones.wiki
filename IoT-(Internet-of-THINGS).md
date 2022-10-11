@@ -6,7 +6,7 @@ Para dar desarollo a laguia numero tres de sistema IoT se plantea  un sistema ag
 ![image](https://user-images.githubusercontent.com/110694269/195079103-b0284f42-d921-4be1-8a21-6b9acb6e2d49.png)
 
 ## Implementacion de sistema Global
-![image](https://user-images.githubusercontent.com/110694269/194984172-f8092105-dab8-4995-a062-148c15dceb60.png)
+   ![image](https://user-images.githubusercontent.com/110694269/194984172-f8092105-dab8-4995-a062-148c15dceb60.png)
 
 # Materiales
 ## Elementos de implementacion Hardware
@@ -52,12 +52,12 @@ Para filtrar los mensajes que son enviados a cada cliente los mensajes se dispon
 
 Los clientes inician una conexión TCP/IP con el broker, el cual mantiene un registro de los clientes conectados. Esta conexión se mantiene abierta hasta que el cliente la finaliza.
 Para ello el cliente envía un mensaje CONNECT que contiene información necesaria. El broker responde con un mensaje CONNACK, que contiene el resultado de la conexión, para enviar los mensajes el cliente emplea mensajes PUBLISH, que contienen el topic y el payload y para suscribirse y desuscribirse se emplean mensajes SUBSCRIBE y UNSUSCRIBE, que el servidor responde con SUBACK y UNSUBACK.
-![image](https://user-images.githubusercontent.com/110694269/195081213-fb8d891b-ef9b-48d7-8018-e4b3702bace7.png)
+     ![image](https://user-images.githubusercontent.com/110694269/195081213-fb8d891b-ef9b-48d7-8018-e4b3702bace7.png)
 
 * Escritura de mensajes.
 Uno de los componentes más importantes del protocolo MQTT es la definición y tipología de los mensajes, ya que son una de las bases de la agilidad en la que radica su fortaleza. Cada mensaje consta de 3 partes:
-![image](https://user-images.githubusercontent.com/110694269/195081357-249ba8dc-c06c-4c97-88a1-ca93011e3b72.png)
-
+     ![image](https://user-images.githubusercontent.com/110694269/195081357-249ba8dc-c06c-4c97-88a1-ca93011e3b72.png)
+  
 * Cabecera fija. Ocupa 2 a 5 bytes, obligatorio. Consta de un código de control, que identifica el tipo de mensaje enviado, y de la longitud del mensaje. La longitud se codifica en 1 a 4 bytes, de los cuales se emplean los 7 primeros bits, y el último es un bit de continuidad.
 * Cabecera variable. Opcional, contiene información adicional que es necesaria en ciertos mensajes o situaciones.
 * Contenido(payload). Es el contenido real del mensaje. Puede tener un máximo de 256 Mb aunque en implementaciones reales el máximo es de 2 a 4 kB.
