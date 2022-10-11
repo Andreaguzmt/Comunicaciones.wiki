@@ -1,6 +1,11 @@
 # Descripcion.
 Para dar desarollo a laguia numero tres de sistema IoT se plantea  un sistema agricola, el cual es un sistema de ciembre cerrado hermeticamente el cual cuanta con control de temperatura del hambiente, humedad tanto del suelo como del hambiente, y el control de luz qaue le inicden a estas drante el transcurso del dia, el control de la variables se puede realizar directamente en el sistema con una lcd, o de forma remota con el acceso a Udibots en donde la variables del sistema se encuantran en actualizacion ocntante, por otra parte el sistema tambien es capaz de interactuar con el ususario medinate un char de mensajeria el cual en este caso se utilizara la aplicacion de telegram, desde donde el usuario puede acceder a las lecturas de las diferentes variables que cuenta el sistema, como tmbien controlar algunos actuadores, como lo son Luces y agua simpre y cuando este lo vea necesario, ya que el sistema cuanta con diversos sensores, este es capaz de controlar todas estas variables dentor del sistema. pior la parte de sensorica se tienen un sensor de DHT11 el cual es un sensor tanto de temperatura como de humedad, asi como un sensor de humedad de suelo YL-69 y para finalizar un sensor de luz, en este caso una fotoresistencia, el sistema esta controlado medante la tarjeta ESP32 la cual a su vez controla los catuadores de luz y riego, esta esta conectada a wifi, para el control de las variables tanto en udibots, como la conexion a la interaccion del usuario. 
 
+# Esuqematico
+
+# Materiales
+
+# Conceptos
 Internet de las cosas
 
 Este es un proceso que permite la comunicacion de dispositivos o elementos elertronicos fisicos, desde domotica, instrumentos de salud, dispositivos medicos, accesorios personales entre otras.
@@ -17,4 +22,6 @@ un modelo de cloud computing se especifica como, los servicios y los recursos in
 El modelo de edge computing distribuye los recursos informaticos a ese extremo de la red, mientras todos los demas se concentran en la nube. Esta ubiacion especfica ofrece informacion util en  poco tiempo por medio de los datos que requiren accion inmediata. 
 un ejemplo industrial es una contruccion en la cual la empresara maneja su maquina atravez de bluetooh que envia los datos a traves de los telefonos inteligentes de los trabajodores, lo cual permite realizar un seguimiento del uso y la ubicacion del equipo.
 
+# Resultados
 
+# Conclusiones
