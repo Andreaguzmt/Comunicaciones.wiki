@@ -3,6 +3,7 @@ Para dar desarollo a laguia numero tres de sistema IoT se plantea  un sistema ag
 
 # Esuqematico
 ## Implemencaion de Hardare
+![image](https://user-images.githubusercontent.com/110694269/195079103-b0284f42-d921-4be1-8a21-6b9acb6e2d49.png)
 
 ## Implementacion de sistema Global
 ![image](https://user-images.githubusercontent.com/110694269/194984172-f8092105-dab8-4995-a062-148c15dceb60.png)
