@@ -73,6 +73,8 @@ Ubidots una plataforma de IoT (Internet de las cosas) que habilita la toma de de
 # Nodo-Red
 Es una herramienta de programación para conectar dispositivos de hardware, AAPI y servicios en línea de formas nuevas e interesantes, esta aplicación es demasiado interactivo pues para realizar la programación y de más conexiones mencionadas maneja conexiones por diagramas deflujo mediante la amplia gama de nodos de la paleta que se pueden implementar en su tiempo de ejecución con un solo clic, utilizando JavaScript se pueden crear dentro del editor utilizando un editor de texto enriquecido, cuanta con mas de 225000 módulos en el repositorio de paquetes de Node, para lograr utilizar al máximo sus capacidades.
 
+![image](https://user-images.githubusercontent.com/111143703/195847409-296ce47b-4388-4abc-936b-e5c2641a63ef.png)
+
 # Protocolos de comunicación WIFI
 Es un conjunto de especificaciones para las redes de área local inalámbricas WLAN, wifi es la siglas de “WIRELESS FIDELITY”, con esta tecnología es posible implementar redes que conectan ordenadores y otros dispositivos, no se requiere uso de cables ya que se efectúa la comunicación por radio frecuencias, una de las ventajas que el usuario puede utilizar dentro del rango de la frecuencia para poder transmitir y recibir datos 
 La primera versión del estándar 802.11 fue lanzada en 1997, después de 7 años de estudios, aproximadamente. Con el surgimiento de nuevas versiones (que serán abordadas más adelante), la versión original pasó a ser conocida como 802.11-1997 o 802.11 legacy.
