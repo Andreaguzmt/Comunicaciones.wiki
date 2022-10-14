@@ -78,6 +78,9 @@ Es un conjunto de especificaciones para las redes de área local inalámbricas W
 La primera versión del estándar 802.11 fue lanzada en 1997, después de 7 años de estudios, aproximadamente. Con el surgimiento de nuevas versiones (que serán abordadas más adelante), la versión original pasó a ser conocida como 802.11-1997 o 802.11 legacy.
 Por tratarse de una tecnología de transmisión por radiofrecuencia, el IEEE (Institute of Electrical and Electronic Engineers) determinó que el estándar pudiera operar en el rango de frecuencias de 2,4 GHz y 2.4835 GHz, una de las ya mencionadas bandas ISM. Las versiones de wifi son 802.11b, 802.11a, 802.11g, 802.11n, 802.11ac esta es la última versión su características de bandas en la velocidad de procesamiento de 433Mb/s pero pude ser superior a 6Gb/s se conoce como wifi 5Gtrabajndo a 5Ghz
 
+![image](https://user-images.githubusercontent.com/111143703/195845197-f1df2900-a7d8-4e64-a0bd-5441fa8a154a.png)
+
+
 
 # LoT y edge computing
 Este complemento proporciona una mayor cobertura y potencia informática, disminuyendo la latencia de comunicación entre los dispositivos de lot y las redes de Ti centrales que se conectan. 
