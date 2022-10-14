@@ -94,9 +94,20 @@ un ejemplo industrial es una construcción en la cual la empresaria maneja su m�
 
 # Resultados
 para el presente informe se mostrará los resultados del montaje tanto físico para el sistema de control para el cultivo y su parte eletronica-digtial
-se empezara con el motaje fisico el cual es el siguiente
+se empezará con el montaje físico el cual es el siguiente
+
 ![image](https://user-images.githubusercontent.com/111143703/195907151-5de56f0f-16ac-4cdb-9773-0d92b8c671b3.png)
+
 ![image](https://user-images.githubusercontent.com/111143703/195907223-54dabd31-4cac-43b4-a7bc-407a9274fdee.png)
 
-esta es una plataforma de madera en donde se tiene el cultivo con los diferentes tipos de sensores para medir las variables a controlar como se observa en las anteriores figuras sensores de humedad y temperatura y control de humedad de la tierra
+esta es una plataforma de madera en donde se tiene el cultivo con los diferentes tipos de sensores para medir las variables a controlar como se observa en las anteriores figuras sensores de humedad y temperatura y control de humedad de la tierra, ahora bien, se mostrar el circuito con los diferentes microcontroladores que transmitirán información y recibirán de udidots y Nodo-RED
+
+![image](https://user-images.githubusercontent.com/111143703/195911652-7b37da5f-3560-4e56-bc33-3322202893dd.png)
+
+ahora bien, se mostrar la plataforma de ubidots personalizada es de tener en unta que el sistema de cultivo hermético se comunica por MQTT el cual esta descrita en las secciones de arriba
+
+![image](https://user-images.githubusercontent.com/111143703/195912043-6b8b9c18-4feb-4285-a8b8-7a3b4caa0082.png)
+
+Cómo se observa se tiene los graficas de las diferentes variables a medir en el sistema mencionada y su botón de encendió comienzo de comunicación con el microcontrolador o ESP32
+
 # Conclusiones
