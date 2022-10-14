@@ -97,7 +97,6 @@ para el presente informe se mostrará los resultados del montaje tanto físico p
 se empezará con el montaje físico el cual es el siguiente
 
 ![image](https://user-images.githubusercontent.com/111143703/195907151-5de56f0f-16ac-4cdb-9773-0d92b8c671b3.png)
-
 ![image](https://user-images.githubusercontent.com/111143703/195907223-54dabd31-4cac-43b4-a7bc-407a9274fdee.png)
 
 esta es una plataforma de madera en donde se tiene el cultivo con los diferentes tipos de sensores para medir las variables a controlar como se observa en las anteriores figuras sensores de humedad y temperatura y control de humedad de la tierra, ahora bien, se mostrar el circuito con los diferentes microcontroladores que transmitirán información y recibirán de udidots y Nodo-RED
