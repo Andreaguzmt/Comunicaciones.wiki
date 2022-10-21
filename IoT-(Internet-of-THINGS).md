@@ -112,5 +112,8 @@ Cómo se observa se tiene los graficas de las diferentes variables a medir en el
 ![image](https://user-images.githubusercontent.com/111143703/197261498-fe6ff27e-adf7-4d23-807a-e1a58b73bb02.png)
 En la siguiente imagen se observa la programación  del botón para generar la conexión desde el modulo wifi al host el cual es un ordenador portátil, el cual es conectado dese nodo red por vía internet que a su vez esta conectado a la aplicación telegram por medio de un Bot este envía mensajes y se comunica con nodo red para posterior envió y recepción de datos de la ESP32 a unidots
 
+![image](https://user-images.githubusercontent.com/111143703/197262485-7e58b01c-587c-40c5-8331-392a117af7a4.png)
+
+Se observa la interfaz de telegram en donde se utiliza el Bot para la comunicación de la ESP32
 
 # Conclusiones
