@@ -116,6 +116,9 @@ En la siguiente imagen se observa la programación  del botón para generar la c
 
 Se observa la interfaz de telegram en donde se utiliza el Bot para la comunicación de la ESP32
 
-
-
 # Conclusiones
+En el prOyecto del cultivo controlado se tiene diferENtes inconvientes con las conexiones de node-red y ubidots, uno en particular se refleja en la sigueinte figura.
+
+![image](https://user-images.githubusercontent.com/110694269/197271809-e0b8c06a-c214-445f-b724-cd2221b2bc45.png)
+
+cómo se observa ubidots no permite el registro de más de 4000 datos despues de este rango la aplicación de ubidots se satura y no permite el ingreso por ende la aplicación se bloquea y no funciona ya que es una prueba gratuita.
