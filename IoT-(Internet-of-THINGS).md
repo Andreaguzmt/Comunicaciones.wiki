@@ -109,4 +109,8 @@ ahora bien, se mostrar la plataforma de ubidots personalizada es de tener en unt
 
 Cómo se observa se tiene los graficas de las diferentes variables a medir en el sistema mencionada y su botón de encendió comienzo de comunicación con el microcontrolador o ESP32
 
+![image](https://user-images.githubusercontent.com/111143703/197261498-fe6ff27e-adf7-4d23-807a-e1a58b73bb02.png)
+En la siguiente imagen se observa la programación  del botón para generar la conexión desde el modulo wifi al host el cual es un ordenador portátil, el cual es conectado dese nodo red por vía internet que a su vez esta conectado a la aplicación telegram por medio de un Bot este envía mensajes y se comunica con nodo red para posterior envió y recepción de datos de la ESP32 a unidots
+
+
 # Conclusiones
