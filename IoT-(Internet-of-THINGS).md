@@ -116,4 +116,6 @@ En la siguiente imagen se observa la programación  del botón para generar la c
 
 Se observa la interfaz de telegram en donde se utiliza el Bot para la comunicación de la ESP32
 
+
+
 # Conclusiones
