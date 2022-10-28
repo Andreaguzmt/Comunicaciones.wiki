@@ -6,9 +6,25 @@ Para iniciar el sistema de control de aforo de pacientes se realiza mediante un 
 Para finalizar se tienen el sistema de control de medicamento, este también se realiza mediante RFID, para el cual cada medicamento tiene asociado un código con sus especificaciones, la base de datos del sistema se encuentra en udibots, la cual cuanta con alarmas mediante telegram a la persona encargada, por si se encuentra con escasez de medicamento, o estos llegan a su fecha de vencimiento. También se cuanta con interacción de entre el usuario, para verificar algunos requerimientos del sistema, cabe aclarar que este proceso también es realizado mediante telegram, para la consulta de estos, el proceso de adquisición de datos se realiza mediante la ESP32, mediante diferentes protocolos de transmisión de datos como serial RS232 o RS485, los datos son enviados a Udibot mediante protocolo http para tener una base de datos asequible desde cualquier dispositivo.
 
 # Esquematico
+## Esquematico general Global
 ![image](https://user-images.githubusercontent.com/110694269/198683740-6fc5b4e8-f8a4-4606-b7c9-a5b9965d061d.png)
 
 # Materiales
+## Hardware
+* Microcontrolador ESp32 
+* Lector RFID
+* Sensor de peoximidad (Ultrasonico)
+* Sensor 
+* Leds
+* Buzzer
+* Tarjetas de proximidad
+* LCD 
+
+## Software
+* IDE de Arduino
+* Plataforma Ubibots
+* Aplicación de mensajería Telegram.
+
 # Conceptos
 # Resultados
 # Conclusiones
