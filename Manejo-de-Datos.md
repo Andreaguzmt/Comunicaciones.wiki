@@ -8,7 +8,7 @@ Para finalizar se tienen el sistema de control de medicamento, este también se 
 # Esquematico
 ## Esquematico general Global
 ![image](https://user-images.githubusercontent.com/110694269/198683740-6fc5b4e8-f8a4-4606-b7c9-a5b9965d061d.png)
-
+En la 
 # Materiales
 ## Hardware
 * Microcontrolador ESp32 
@@ -26,5 +26,6 @@ Para finalizar se tienen el sistema de control de medicamento, este también se 
 * Aplicación de mensajería Telegram.
 
 # Conceptos
+
 # Resultados
 # Conclusiones
