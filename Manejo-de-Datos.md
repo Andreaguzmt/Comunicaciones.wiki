@@ -8,6 +8,7 @@ Para finalizar se tienen el sistema de control de medicamento, este también se 
 # Esquematico
 ## Esquematico general Global
 ![image](https://user-images.githubusercontent.com/110694269/198683740-6fc5b4e8-f8a4-4606-b7c9-a5b9965d061d.png)
+
 En la imagen se ve las relaciones globales que se tienen para el proyecto, la recepción de datos es producida mediante RS-485, son recibidos mediante el uso de la ESP32, los datos son enviados a Udibots mediante protocolo http, en donde serán almacenados en una base de datos, para la recolección de alguna de las variables obtenidas, se realiza la lectura de esclavo maestro, las alarmas presentes en el sistema se encuentran de 3 tipos, un buzzer para la proximidad de emergencia entrantes mediante ambulancia, y alarmas personalizadas para el personal de farmacia mediante el uso de telegram,  por otro lado, también se cuenta con la integración de solicitud de información por parte de usuarios o personal administrativo, el cual contara con validación para estos, esta consulta de información se podrá realizar atreves de telegram para cualquier usuario, y mediante udibots para control de información especifica de personal y medicamentos.
 
 # Materiales
