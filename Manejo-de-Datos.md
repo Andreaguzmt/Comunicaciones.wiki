@@ -29,5 +29,42 @@ En la imagen se ve las relaciones globales que se tienen para el proyecto, la re
 
 # Conceptos
 
+## Internet de las cosas (IoT).
+Este es un proceso que permite la comunicación de dispositivos o elementos electrónicos físicos, desde domótica, instrumentos de salud, dispositivos médicos, accesorios personales entre otras.
+
+Este término hace referencia a todo lo que puede transmitir y enviar datos atreves de redes inalámbricas, un ejemplo podría ser un termostato, el cual recibe la ubicación de un automóvil inteligente mientras conduce para ajustar la temperatura de casa antes de llegar a su hogar.
+
+el internet de las cosas también está involucrado industrialmente pues las soluciones de loT para las empresas permiten la mejor de la ciber seguridad, entablando modelos comerciales más optimizados entre os clientes y servidores, uno de los retos es intervenir en el procesamiento de datos conocidos como BIG DATA al igual que la seguridad es demasiado importante por ello se debe tener precaución a la hora de diseñar estos sistemas
+### Protocolos de comunicación IoT
+Para la implementación de IoT se trabajan diferentes protocolos de comunicación, tales como:
+
+De acceso de red suponen la capa inferior la cual permite la conexión entre dos máquinas, en la cual entran redes wifi, Ethernet, 3G, 5G entre otras.
+De transmisión: utilizado para codificar la información que es enviada a través de las redes mencionadas anteriormente. Dentro de estos se encuentran los protocolos IT y OT.
+Los protocolos IT transmiten información a internet u otro dispositivo IoT.
+Los protocolos loT (industrial) el cual permite la comunicación entre equipos industriales.
+Entre los protocolos de IoT no existe una estandarización, pero si se tienen algunas pautas de forma habitual. Los protocolos de comunicación entre los dispositivos IoT más habituales son, MQTT, CoAP y HTTP. Son altamente flexibles ya que están pensados para transmitir cualquier tipo de información.
+
+## RFID
+RFID es un sistema de identificación de productos, utiliza las ondas de radio para comunicarse con un microchip, que puede estar montado sobre gran cantidad de soportes, como por ejemplo un tag o etiqueta RFID, una tarjeta o un transpondedor. Cuentan con una gran capacidad de almacenamiento de datos, por lo que permitirán guardar mucha más información que las etiquetas de código de barras tradicional. Su tecnología hace que sean muy difíciles de duplicar lo que aumenta su seguridad y además, permiten realizar la lectura de forma prácticamente instantánea, a distancia y sin necesidad de línea de visión.
+
+RFID permite identificar y transmitir la información sobre un objeto, a través de ondas de radiofrecuencia. Para hacerlo, se necesita una etiqueta RFID (en inglés, Radio Frecuency Identification), la cual permite almacenar, transmitir o identificar esos datos. Para la lectura de esos datos, se necesita un lector y una antena RFID, que identificará el Tag y leerá a distancia el contenido de la etiqueta inteligente pegada al objeto.
+
+![image](https://user-images.githubusercontent.com/110694269/198690131-b6cf29c6-89ba-422b-bb59-cce4d9cc4dae.png)
+
+Se puede realizar su aplicacion en varias areas, como es logistica, alimentacion, hospitales, tarjetas de credito, bibliotecas, ganaderia,  control de acceso, induatrial , tiendas entre otros.
+## HTTP
+
+## Ubidots
+Ubidots una plataforma de IoT (Internet de las cosas) que habilita la toma de decisiones a empresas de integración de sistemas a nivel global. Esta aplicación permite enviar datos de sensores a la nube, configurar tableros y alertas, conectarse con otras plataformas, usar herramientas de analítica y arrojar mapas de datos en tiempo real.
+
+![image](https://user-images.githubusercontent.com/110694269/198689871-31332db8-d63d-416a-9882-d413d4f158f0.png)
+
+
+## Protocolos de comunicación WIFI
+Es un conjunto de especificaciones para las redes de área local inalámbricas WLAN, wifi es la siglas de “WIRELESS FIDELITY”, con esta tecnología es posible implementar redes que conectan ordenadores y otros dispositivos, no se requiere uso de cables ya que se efectúa la comunicación por radio frecuencias, una de las ventajas que el usuario puede utilizar dentro del rango de la frecuencia para poder transmitir y recibir datos La primera versión del estándar 802.11 fue lanzada en 1997, después de 7 años de estudios, aproximadamente. Con el surgimiento de nuevas versiones (que serán abordadas más adelante), la versión original pasó a ser conocida como 802.11-1997 o 802.11 legacy. Por tratarse de una tecnología de transmisión por radiofrecuencia, el IEEE (Institute of Electrical and Electronic Engineers) determinó que el estándar pudiera operar en el rango de frecuencias de 2,4 GHz y 2.4835 GHz, una de las ya mencionadas bandas ISM. Las versiones de wifi son 802.11b, 802.11a, 802.11g, 802.11n, 802.11ac esta es la última versión su características de bandas en la velocidad de procesamiento de 433Mb/s pero pude ser superior a 6Gb/s se conoce como wifi 5Gtrabajndo a 5Ghz.
+
+![image](https://user-images.githubusercontent.com/110694269/198689788-4d364d1e-a513-403e-a4fe-66fc6d60f788.png)
+
+
 # Resultados
 # Conclusiones
