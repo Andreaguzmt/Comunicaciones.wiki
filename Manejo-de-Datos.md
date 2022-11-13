@@ -115,82 +115,81 @@ Ahora bien se debe interpretar que los sistemas implementados están determinado
 ## Control de personal
 Ahora se tienen en cuenta que médicos se encuentran en turno, para ello se presenta una relación directa, en este caso en particular se presenta que para realizar una relación con el protocolo RFID, cada médico al entrar en el hospital, activará unos servomotores que le abrirán las puertas, y después de ello se mostrará una alarma de activación para este caso en primera medida se anexara el código de  funciones para este caso la funcion de medicos se presenta de la siguiente forma.
 
-`void medicos(){`
-  `if ( ! mfrc522.PICC_IsNewCardPresent()) `
-  `{return;}`
-  `if ( ! mfrc522.PICC_ReadCardSerial()) `
-  `{return; }`
-  `Serial.print("UID tag :");`
-  `String content= "";`
-  `byte letter;`
-  `for (byte i = 0; i < mfrc522.uid.size; i++) `
-  `{`
-     `Serial.print(mfrc522.uid.uidByte[i] < 0x10 ? " 0" : " ");`
-     `Serial.print(mfrc522.uid.uidByte[i], HEX);`
-     `content.concat(String(mfrc522.uid.uidByte[i] < 0x10 ? " 0" : " "));`
-     `content.concat(String(mfrc522.uid.uidByte[i], HEX));`
-  `}`
-  `Serial.print("Message : ");`
-  `content.toUpperCase();`
+void medicos(){
+  if ( ! mfrc522.PICC_IsNewCardPresent()) 
+  {return;}
+  if ( ! mfrc522.PICC_ReadCardSerial()) 
+  {return; }
+  Serial.print("UID tag :");
+  String content= "";
+  byte letter;
+  for (byte i = 0; i < mfrc522.uid.size; i++) 
+  {
+     Serial.print(mfrc522.uid.uidByte[i] < 0x10 ? " 0" : " ");
+     Serial.print(mfrc522.uid.uidByte[i], HEX);
+     content.concat(String(mfrc522.uid.uidByte[i] < 0x10 ? " 0" : " "));
+     content.concat(String(mfrc522.uid.uidByte[i], HEX));
+  }
+  Serial.print("Message : ");
+  content.toUpperCase();
   
-  `if (content.substring(1) == "32 E1 25 1E")`
-      `{`
-        `Serial.println("Authorized access");`
-        `Serial.println("Doc. Juan Rios");`
-            `ubidots.add("juan",1);  `
-            `ubidots.send("protocolo_http"); `
-        `delay(500);`
-        `digitalWrite(LED_J, HIGH);`
-        `myServo.write(90);`
-        `delay(2000);`
-        `myServo.write(0);`
-        `delay(8000);`
-        `digitalWrite(LED_J, LOW);`
-            `ubidots.add("juan",0);  `
-            `ubidots.send("protocolo_http");`
-      `}`
-  `else{`
-        `if (content.substring(1) == "42 8B 99 1E") {`
-            `Serial.println("Authorized access");`
-            `Serial.println("Doc. Santiago Colmenares");`
-            `ubidots.add("santiago",1);  `
-            `ubidots.send("protocolo_http"); `
-            `delay(500);`
-            `digitalWrite(LED_S, HIGH);`
-            `myServo.write(90);`
-            `delay(2000);`
-            `myServo.write(0);`
-            `delay(8000);`
-            `digitalWrite(LED_S, LOW);`
-            `ubidots.add("santiago",0);  `
-            `ubidots.send("protocolo_http");`
-            `}`
-        `else {`
-              `if (content.substring(1) == "A2 B4 E8 E8") {`
-                  `Serial.println("Authorized access");`
-                  `Serial.println("Doc. Andrea Guzman");`
-                  `ubidots.add("andrea",1);  `
-                  `ubidots.send("protocolo_http"); `
-                  `delay(500);`
-                  `digitalWrite(LED_A, HIGH);`
-                  `myServo.write(90);`
-                  `delay(2000);`
-                  `myServo.write(0);`
-                  `delay(8000);`
-                  `digitalWrite(LED_A, LOW);`
-                   `ubidots.add("andrea",0);  `
-                   `ubidots.send("protocolo_http");`
-                  
-                  `}`
-            `else {`
-                  `Serial.println(" Access denied");`
-                  `digitalWrite(LED_N, HIGH);`
-                  `delay(1000);`
-                  `digitalWrite(LED_N, LOW);`
-                  `}`
-            `}  `
-      `}`
-  `} `
+  if (content.substring(1) == "32 E1 25 1E")
+      {
+        Serial.println("Authorized access");
+        Serial.println("Doc. Juan Rios");
+            ubidots.add("juan",1);  
+            ubidots.send("protocolo_http"); 
+        delay(500);
+        digitalWrite(LED_J, HIGH);
+        myServo.write(90);
+        delay(2000);
+        myServo.write(0);
+        delay(8000);
+        digitalWrite(LED_J, LOW);
+            ubidots.add("juan",0);  
+            ubidots.send("protocolo_http");
+      }
+  else{
+        if (content.substring(1) == "42 8B 99 1E") {
+            Serial.println("Authorized access");
+            Serial.println("Doc. Santiago Colmenares");
+            ubidots.add("santiago",1);  
+            ubidots.send("protocolo_http"); 
+            delay(500);
+            digitalWrite(LED_S, HIGH);
+            myServo.write(90);
+            delay(2000);
+            myServo.write(0);
+            delay(8000);
+            digitalWrite(LED_S, LOW);
+            ubidots.add("santiago",0);  
+            ubidots.send("protocolo_http");
+            }
+        else {
+              if (content.substring(1) == "A2 B4 E8 E8") {
+                  Serial.println("Authorized access");
+                  Serial.println("Doc. Andrea Guzman");
+                  ubidots.add("andrea",1);  
+                  ubidots.send("protocolo_http"); 
+                  delay(500);
+                  digitalWrite(LED_A, HIGH);
+                  myServo.write(90);
+                  delay(2000);
+                  myServo.write(0);
+                  delay(8000);
+                  digitalWrite(LED_A, LOW);
+                   ubidots.add("andrea",0);  
+                   ubidots.send("protocolo_http");}
+            else {
+                  Serial.println(" Access denied");
+                  digitalWrite(LED_N, HIGH);
+                  delay(1000);
+                  digitalWrite(LED_N, LOW);
+                  }
+            }  
+      }
+  } 
+
 
 Para este caso se presenta que la relación directa entre las funciones especificadas para un control se puede aplicar de tal forma que mediante unos códigos de tarjetas el cual poseen el protocolo RFID es posible identificar a los médicos, que para este caso son los integrantes del equipo, esto representa a su vez la cualidad de diseño, para ello en la interfaz gráfica se presenta el siguiente control para médicos del sistema, estos se encuentran determinados mediante los siguientes sistemas.
 
@@ -201,71 +200,72 @@ Cada vez que un medico se activa presenta una alarma de color verde, la cual rep
 ## Control de medicamentos existentes en farmacia
 Tambien se cuanta con la administración de medicamento y el control del mismo, para este caso se aplican 2 medicamentos, que son regulados mediante una relación directa entre los componentes directos de todos aquellos sistemas de relación directa, es por ello que para el código general se presentan los siguientes parámetros.
 
-`void medicamentos(){`
+void medicamentos(){
     
- `if ( ! mfrc522.PICC_IsNewCardPresent()) `
-  `{return;}`
-  `if ( ! mfrc522.PICC_ReadCardSerial()) `
-  `{return;}`
+ if ( ! mfrc522.PICC_IsNewCardPresent()) 
+  {return;}
+  if ( ! mfrc522.PICC_ReadCardSerial()) 
+  {return;}
 
-  `Serial.print("UID tag :");`
-  `String content= "";`
-  `byte letter;`
-  `for (byte i = 0; i < mfrc522.uid.size; i++) `
-  `{`
-     `Serial.print(mfrc522.uid.uidByte[i] < 0x10 ? " 0" : " ");`
-     `Serial.print(mfrc522.uid.uidByte[i], HEX);`
-     `content.concat(String(mfrc522.uid.uidByte[i] < 0x10 ? " 0" : " "));`
-     `content.concat(String(mfrc522.uid.uidByte[i], HEX));`
-  `}`
-  `Serial.print("Message : ");`
-  `content.toUpperCase();`
+  Serial.print("UID tag :");
+  String content= "";
+  byte letter;
+  for (byte i = 0; i < mfrc522.uid.size; i++) 
+  {
+     Serial.print(mfrc522.uid.uidByte[i] < 0x10 ? " 0" : " ");
+     Serial.print(mfrc522.uid.uidByte[i], HEX);
+     content.concat(String(mfrc522.uid.uidByte[i] < 0x10 ? " 0" : " "));
+     content.concat(String(mfrc522.uid.uidByte[i], HEX));
+  }
+  Serial.print("Message : ");
+  content.toUpperCase();
 
-`if (content.substring(1) == "6C E6 62 6F")`
-      `{`
-        `Serial.println("amoxicilina");`
-        `Serial.println();`
-        `amoxicilina=15;`
-        `ubidots.add("amoxacilina",amoxicilina);  `
-        `ubidots.send("protocolo_http"); `
-      `}`
-      `else{`
-        `if (content.substring(1) == "9C EC 64 6F")`
-      `{`
-        `Serial.println("acetaminofen");`
-        `Serial.println();`
-        `acetaminofen=15;`
-         `ubidots.add("acetaminofen",acetaminofen);  `
-         `ubidots.send("protocolo_http"); `
-      `}`
-      `else{`
-        `if (content.substring(1) == "FC CF 62 6F" && amoxicilina<=15)`
-      `{`
-        `Serial.println("reduccion amoxicilina");`
-        `Serial.println();`
-        `amoxicilina--;`
-        `Serial.println(amoxicilina);`
-         `ubidots.add("amoxacilina",amoxicilina);  `
-         `ubidots.send("protocolo_http"); `
-      `} else {`
-        `if (content.substring(1) == "2C E6 62 6F" && acetaminofen<=15)`
-      `{`
-        `Serial.println("reduccion de acetaminofen");`
-        `Serial.println();`
-        `acetaminofen--;`
-        `Serial.println(acetaminofen);`
-         `ubidots.add("acetaminofen",acetaminofen);  `
-         `ubidots.send("protocolo_http"); `
-        `}`
-        `}`
-      `}`
-    `}`
-    `if(acetaminofen<=5 || amoxicilina <=5)`
-    `{`
-      `Serial.println("falta de medicamento");`
-       `ubidots.add("notificmedic",0);  `
-       `ubidots.send("protocolo_http"); }`
-`}`
+if (content.substring(1) == "6C E6 62 6F")
+      {
+        Serial.println("amoxicilina");
+        Serial.println();
+        amoxicilina=15;
+        ubidots.add("amoxacilina",amoxicilina);  
+        ubidots.send("protocolo_http"); 
+      }
+      else{
+        if (content.substring(1) == "9C EC 64 6F")
+      {
+        Serial.println("acetaminofen");
+        Serial.println();
+        acetaminofen=15;
+         ubidots.add("acetaminofen",acetaminofen);  
+         ubidots.send("protocolo_http"); 
+      }
+      else{
+        if (content.substring(1) == "FC CF 62 6F" && amoxicilina<=15)
+      {
+        Serial.println("reduccion amoxicilina");
+        Serial.println();
+        amoxicilina--;
+        Serial.println(amoxicilina);
+         ubidots.add("amoxacilina",amoxicilina);  
+         ubidots.send("protocolo_http"); 
+      } else {
+        if (content.substring(1) == "2C E6 62 6F" && acetaminofen<=15)
+      {
+        Serial.println("reduccion de acetaminofen");
+        Serial.println();
+        acetaminofen--;
+        Serial.println(acetaminofen);
+         ubidots.add("acetaminofen",acetaminofen);  
+         ubidots.send("protocolo_http"); 
+        }
+        }
+      }
+    }
+    if(acetaminofen<=5 || amoxicilina <=5)
+    {
+      Serial.println("falta de medicamento");
+       ubidots.add("notificmedic",0);  
+       ubidots.send("protocolo_http"); }
+}
+
 
 Para este caso el control de los medicamentos presenta 2 tiempos en los cuales las relaciones es de carga de medicamentos y despues cuando sale uno de ellos, se define una variable de 15 medicamentos tanto de amoxicilina como de acetaminofén, en la cual la relación se determina mediante las cargas respectivas por un sticker RFID, para este caso la interfaz presenta además de los dos tiempos unas alarmas de activación.
 
