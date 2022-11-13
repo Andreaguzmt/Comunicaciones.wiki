@@ -88,4 +88,230 @@ Es un conjunto de especificaciones para las redes de área local inalámbricas W
 
 
 # Resultados
+Para el caso de las interfaces gráficas, se debe tener en cuenta que en el código de implementación primero se presentan las interfaces para este caso el código de arduino se realiza mediante códigos en funciones cada una de ellas será la encargada de controlar los procesos directamente en los sistemas de implementación, es por ello que hay que tener en cuenta que para los casos paramétricos se presenta cada apartado del código en general, es por ello que se debe tener presente que el sistema se analiza de la siguiente forma.
+
+## Proximidad de ambulancia
+Para este caso se presenta que cada uno de los componentes directos del sistema, se presentan de tal forma que para este parámetro se sensa gracias a un ultrasonido que presenta gráficamente la proximidad de una ambulancia, aparente en el sistema, este se encontrará representado de tal forma que es posible interpretar que la relación directa en el sistema se presenta de la siguiente manera.
+
+void ambulancia(){
+  digitalWrite(trigPin, LOW); //Recibimiento del pulso.
+  delayMicroseconds(5);
+  digitalWrite(trigPin, HIGH);//Env o del pulso.
+  delayMicroseconds(10);
+  tiempo = pulseIn(echoPin, HIGH); //F rmula para medir el pulso entrante.
+  distancia = 0.017 * tiempo; //F rmula para calcular la distancia del sensor ultras nico.
+  ubidots.add("ambulancia", distancia);  // nombre de la variable en ubidots
+   ubidots.send("protocolo_http");  
+   if(distancia>=50){
+  ubidots.add("alertambul",1);  
+  ubidots.send("protocolo_http"); 
+   }
+}
+
+Ahora bien se debe interpretar que los sistemas implementados están determinados por un protocolo de comunicación HTTP que es el encargado de enviar un request, este a su vez se presenta en la cualidad de actuar directamente con ubidots de tal forma que es posible ver gráficamente este resultado en el margen específico, resultando así una visualización directa, en el sistema de base de datos de tal forma que:
+
+![image](https://user-images.githubusercontent.com/110694269/201506175-84131e00-3844-4298-8e12-c1b7e9355e03.png)
+
+## Control de personal
+Ahora se tienen en cuenta que médicos se encuentran en turno, para ello se presenta una relación directa, en este caso en particular se presenta que para realizar una relación con el protocolo RFID, cada médico al entrar en el hospital, activará unos servomotores que le abrirán las puertas, y después de ello se mostrará una alarma de activación para este caso en primera medida se anexara el código de  funciones para este caso la funcion de medicos se presenta de la siguiente forma.
+
+void medicos(){
+  if ( ! mfrc522.PICC_IsNewCardPresent()) 
+  {return;}
+  if ( ! mfrc522.PICC_ReadCardSerial()) 
+  {return; }
+  Serial.print("UID tag :");
+  String content= "";
+  byte letter;
+  for (byte i = 0; i < mfrc522.uid.size; i++) 
+  {
+     Serial.print(mfrc522.uid.uidByte[i] < 0x10 ? " 0" : " ");
+     Serial.print(mfrc522.uid.uidByte[i], HEX);
+     content.concat(String(mfrc522.uid.uidByte[i] < 0x10 ? " 0" : " "));
+     content.concat(String(mfrc522.uid.uidByte[i], HEX));
+  }
+  Serial.print("Message : ");
+  content.toUpperCase();
+  
+  if (content.substring(1) == "32 E1 25 1E")
+      {
+        Serial.println("Authorized access");
+        Serial.println("Doc. Juan Rios");
+            ubidots.add("juan",1);  
+            ubidots.send("protocolo_http"); 
+        delay(500);
+        digitalWrite(LED_J, HIGH);
+        myServo.write(90);
+        delay(2000);
+        myServo.write(0);
+        delay(8000);
+        digitalWrite(LED_J, LOW);
+            ubidots.add("juan",0);  
+            ubidots.send("protocolo_http");
+      }
+  else{
+        if (content.substring(1) == "42 8B 99 1E") {
+            Serial.println("Authorized access");
+            Serial.println("Doc. Santiago Colmenares");
+            ubidots.add("santiago",1);  
+            ubidots.send("protocolo_http"); 
+            delay(500);
+            digitalWrite(LED_S, HIGH);
+            myServo.write(90);
+            delay(2000);
+            myServo.write(0);
+            delay(8000);
+            digitalWrite(LED_S, LOW);
+            ubidots.add("santiago",0);  
+            ubidots.send("protocolo_http");
+            }
+        else {
+              if (content.substring(1) == "A2 B4 E8 E8") {
+                  Serial.println("Authorized access");
+                  Serial.println("Doc. Andrea Guzman");
+                  ubidots.add("andrea",1);  
+                  ubidots.send("protocolo_http"); 
+                  delay(500);
+                  digitalWrite(LED_A, HIGH);
+                  myServo.write(90);
+                  delay(2000);
+                  myServo.write(0);
+                  delay(8000);
+                  digitalWrite(LED_A, LOW);
+                   ubidots.add("andrea",0);  
+                   ubidots.send("protocolo_http");
+                  
+                  }
+            else {
+                  Serial.println(" Access denied");
+                  digitalWrite(LED_N, HIGH);
+                  delay(1000);
+                  digitalWrite(LED_N, LOW);
+                  }
+            }  
+      }
+  } 
+
+Para este caso se presenta que la relación directa entre las funciones especificadas para un control se puede aplicar de tal forma que mediante unos códigos de tarjetas el cual poseen el protocolo RFID es posible identificar a los médicos, que para este caso son los integrantes del equipo, esto representa a su vez la cualidad de diseño, para ello en la interfaz gráfica se presenta el siguiente control para médicos del sistema, estos se encuentran determinados mediante los siguientes sistemas.
+
+![image](https://user-images.githubusercontent.com/110694269/201506264-86bb6a59-9634-4bd7-a3ea-fa0bab56addb.png)
+
+Cada vez que un medico se activa presenta una alarma de color verde, la cual representa su actividad en el hospotal, esto a su vez se representa con un horario laboral de 8 horas que en el codigo se presnentan como 8 segundos en el cual posteriormente a este tiempo el medico se retira por tanto deja su actividad y el modulo ilustrador retoma su color gris.
+
+## Control de medicamentos existentes en farmacia
+Tambien se cuanta con la administración de medicamento y el control del mismo, para este caso se aplican 2 medicamentos, que son regulados mediante una relación directa entre los componentes directos de todos aquellos sistemas de relación directa, es por ello que para el código general se presentan los siguientes parámetros.
+
+void medicamentos(){
+    
+ if ( ! mfrc522.PICC_IsNewCardPresent()) 
+  {return;}
+  if ( ! mfrc522.PICC_ReadCardSerial()) 
+  {return;}
+
+  Serial.print("UID tag :");
+  String content= "";
+  byte letter;
+  for (byte i = 0; i < mfrc522.uid.size; i++) 
+  {
+     Serial.print(mfrc522.uid.uidByte[i] < 0x10 ? " 0" : " ");
+     Serial.print(mfrc522.uid.uidByte[i], HEX);
+     content.concat(String(mfrc522.uid.uidByte[i] < 0x10 ? " 0" : " "));
+     content.concat(String(mfrc522.uid.uidByte[i], HEX));
+  }
+  Serial.print("Message : ");
+  content.toUpperCase();
+
+if (content.substring(1) == "6C E6 62 6F")
+      {
+        Serial.println("amoxicilina");
+        Serial.println();
+        amoxicilina=15;
+        ubidots.add("amoxacilina",amoxicilina);  
+        ubidots.send("protocolo_http"); 
+      }
+      else{
+        if (content.substring(1) == "9C EC 64 6F")
+      {
+        Serial.println("acetaminofen");
+        Serial.println();
+        acetaminofen=15;
+         ubidots.add("acetaminofen",acetaminofen);  
+         ubidots.send("protocolo_http"); 
+      }
+      else{
+        if (content.substring(1) == "FC CF 62 6F" && amoxicilina<=15)
+      {
+        Serial.println("reduccion amoxicilina");
+        Serial.println();
+        amoxicilina--;
+        Serial.println(amoxicilina);
+         ubidots.add("amoxacilina",amoxicilina);  
+         ubidots.send("protocolo_http"); 
+      } else {
+        if (content.substring(1) == "2C E6 62 6F" && acetaminofen<=15)
+      {
+        Serial.println("reduccion de acetaminofen");
+        Serial.println();
+        acetaminofen--;
+        Serial.println(acetaminofen);
+         ubidots.add("acetaminofen",acetaminofen);  
+         ubidots.send("protocolo_http"); 
+        }
+        }
+      }
+    }
+    if(acetaminofen<=5 || amoxicilina <=5)
+    {
+      Serial.println("falta de medicamento");
+       ubidots.add("notificmedic",0);  
+       ubidots.send("protocolo_http"); }
+}
+
+Para este caso el control de los medicamentos presenta 2 tiempos en los cuales las relaciones es de carga de medicamentos y despues cuando sale uno de ellos, se define una variable de 15 medicamentos tanto de amoxicilina como de acetaminofén, en la cual la relación se determina mediante las cargas respectivas por un sticker RFID, para este caso la interfaz presenta además de los dos tiempos unas alarmas de activación.
+
+![image](https://user-images.githubusercontent.com/110694269/201506341-ee10a831-4c1e-46d0-94d0-9b30988c1496.png)
+
+Para este caso se debe presentar que para la relación de la cantidad de medicamentos se representa mediante una bateria que posee 3 tiempos, hasta 10 tiene el color verde, hasta 5 el amarillo, y una vez baja de este resultado tiende a rojo y el color de las alarmas cambia de amarillo a azul esto es de principal entendimiento, puesto a que esto representa esquematicamente que ocurre en los procesos directos del sistema.
+
+## Aforo de personas en espera
+Por ultimo  se tienen la relación directa de los esquemas presentes en el sistema se posee un control de aforo que se realiza directamente en la interfaz, este se realiza de tal manera que para el caso particular se debe esquematizar que también si se presenta una alerta por aforo o algún desastre dentro del hospital esto activará una alarma directa la cual posee la información y es la propiedad de envío de los datos, es por ello que se debe tener presente en gran medida, la cantidad de datos presentes para este caso en la interfaz gráfica se presenta de tal forma que para realizar el control de las relaciones del aforo y las alarmas se presenta una representación tal que:
+
+![image](https://user-images.githubusercontent.com/110694269/201506373-cedd0d19-82fe-46e4-9eb6-62da6e8e10c9.png)
+
+Este último protocolo de comunicaciones presenta esquemas específicos de aforo y alarmas naturales que genere el sistema, cuando este se encuentra en un rango específico, puede variar su color según sea el caso particular de especificación técnica, es por ello que se pueden desarrollar varios parámetros inmersos en el sistema, esto se encuentra representado de tal manera que se puede representar bien en el sistema.
+
+Ahora bien aparte de las variables medidas por el sistema, los protocolos de almacenamiento de los datos en la base de datos se realiza directamente con el apartado de Ubidots, que es capaz de exportar estos documentos en formatos CSV, para que el usuario pueda interpretar, este resultado puede ser extraído de cualquiera que sea la variable que se desee conocer estos datos mostraran, la fecha y la hora, el número de la variable y el nombre de la misma, es por ello que se debe tener presente a continuación el margen de pasos para lograr obtener la relación enviada a la base de datos que toma las muestras en tiempo real.
+
+![image](https://user-images.githubusercontent.com/110694269/201506456-e8249346-7891-4fe9-828c-2f0915d5a60a.png)
+
+Tal y como se presenta en los parámetros de variables es posible acceder a cada una de ellas en total el sistema presenta 10 tipos diferentes de variables, dentro de las cuales un gran porcentaje de las mismas, pueden ser observadas en varios estilos, y dependiente de los parámetros, a manera de ejemplo se realizan de tal forma que sea posible ver gráficamente qué ocurre en el sistema, esto a su vez se encuentra representado de la siguiente manera.
+![image](https://user-images.githubusercontent.com/110694269/201506469-52e2155d-b483-4846-a35e-de2de0956cf2.png)
+
+Para este caso la recepción de datos se presenta que para los apartados de la relación de la transmisión de los datos se debe proporcionar un correo electrónico el cual llegara un archivo que puede ser descargable, tal como se presenta a continuación, este parámetro específico, se presenta de tal forma que para representar el sistem se debe tener en cuenta que la relación de transferencia se presenta de tal forma que para realizar esto se anexan los pasos
+
+![image](https://user-images.githubusercontent.com/110694269/201506480-874239e3-f087-4e6e-a6fb-d7977d1b3f0f.png)
+
+El correo electrónico que se debe presentar para la correcta relación de las variables.
+
+![image](https://user-images.githubusercontent.com/110694269/201506490-4e2cb9b5-4344-4ce5-8f3c-2d7df74740f2.png)
+
+Este correo agreda el archivo de excel que puede ser descargado en el sistema y realiza una correlación de los datos, formando así la respectiva base de datos, del sistema, es por ello que se debe presentar que las relaciones de los datos específicos están determinadas por los datos censados con parámetros anteriores.
+
+![image](https://user-images.githubusercontent.com/110694269/201506504-483f2446-3446-4be8-8afd-49803e0d2fe7.png)
+
+Los archivos SCV, son aquellos que poseen una identificación de valores separando por comas cada apartado del sistema, es por ello que para presentar los datos el sistema de recepción debe tener la capacidad de separarlos, o la persona que lo reciba debe poseer la capacidad de interpretarlos en sus diversos usos.
+
+Ahora bien para la proyección de alarmas únicamente se realizará mediante TELEGRAM, para este caso haciendo uso de la aplicación Node-red se aplica una relación directa en la cual se pueden interconectar 2 sistemas directos, es por ello que para aplicar los parámetros dentro de la simulación se realiza por medio de las escalas de medición, es por ello que hay que tener presente la relación directa que debe tener con los nodos del sistema para este caso se presenta la relación directa entre los comandos del sistemas y nos nodos anexados a los mismos con esto descrito se presenta que, para el uso de dichos nodos.
+
+![image](https://user-images.githubusercontent.com/110694269/201506516-96aac226-5c83-4cd0-b723-22ed7998278d.png)
+
+Por último estos parámetros de visualización se obtienen en la interfaz de un bot creado en telegram, para este caso se presenta que todas aquellas relaciones estimadas cuando se presenta una alarma en el sistema , se estima que el sistema presentará una alarma según sea el caso particular.
+
+![image](https://user-images.githubusercontent.com/110694269/201506535-8693b8ea-6ae6-4cca-a441-6cecab1eea46.png)
+
 # Conclusiones
+El protocolo HTTP es un protocolo ampliable y fácil de usar. Sin embargo es un poco lento comparado con el UDP este solo envía datos sin importar la información, en cambio el HTTP tiene parámetros  de configuración más avanzados tales como el caché, flexibilidad, autentificación y proxies, es más sencillo de configurar y este permite que el envío de datos sea mejor que el ya mencionado UDP. 
+
+Se tiene problemas con la base de datos ubidots pues este tiene restricciones de datos y demás más acerca de la misma, se debe puesto a la suscripción premium de esta base, sin embargo el proceso funciona correctamente vía wifi, teniendo en cuenta la comunicación con el microcontrolador y las diferente conexiones con las aplicación de NodeRed el cual permite tal funcionamiento de la base de datos Hospitalaria.
+
+Los protocolos de comunicación específica son capaces de interpretar la información respectiva de la información, el tratamiento de datos y el envío de los mismos, que posteriormente puede ser procesado para el envío de las alarmas del sistema.
