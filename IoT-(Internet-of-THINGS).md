@@ -107,16 +107,18 @@ Por una parte se tienen la validación del porcentaje de humedad del suelo, el c
 Además de tener la validación de la cantidad de energía lumínica que requiere el sistema para el correcto crecimiento de los especímenes, esto se realiza mediante una fotoresistencia, la cual al detectar niveles bajos en la intensidad de la luz natural activa las luces del sistema para equilibrar este porcentaje, en este proceso se tuvieron problemas con las medidas de lo lúmenes al no tener un estándar fijo con el cual compara, por lo cual al final se optó por la implementación de un potenciómetro logarítmico, con al cual se enviaron las alarmas del sistema a la interfaz trabajada en ubidots. 
 
 Y por último se tienen el manejo de temperatura y humedad ambiente, estas fueron solo variables que se obtuvieron mediante el sensor DHT11, estas variables también cuentan con alarmas para la interfaz
+
 ![image](https://user-images.githubusercontent.com/111143703/195907151-5de56f0f-16ac-4cdb-9773-0d92b8c671b3.png)
 ![image](https://user-images.githubusercontent.com/111143703/195907223-54dabd31-4cac-43b4-a7bc-407a9274fdee.png)
 ![image](https://user-images.githubusercontent.com/111143703/195911652-7b37da5f-3560-4e56-bc33-3322202893dd.png)
+
 Comunicación mqtt con ubidots 
 
 Mediante la comunicación MQTT se realiza la interfaz gráfica de alarmas del sistema según algunos niveles de las variables censadas, en la cual se visualiza tanto el valor de la variable en determinado tiempo. Para esta se realizaron pruebas en 2 cuentas de Ubidots , ya que el sistema solo cuenta con un alcance máximo de 4000 datos, los cuales no se tenían previstos en la implementación y el sistema desde la tarjeta manda las variables ininterrumpidamente, al llegar a estos valores, el sistema detiene la lectura ya que las cuentas con las que se están trabajando cuentan con bastantes restricciones al no ser pagas. 
 
 El sistema cuenta con tan solo 4 variables censadas, lo cual se suficiente para su visualización en ubidots, además se ve el comportamiento desde el inicio de las lecturas en las gráficas relacionadas a la variable, la lectura de estas con enviadas según el requerimiento del usuario mediante una alarma de telegram en ubidots, por medio de un botón en la interfaz. 
 
-![image](https://user-images.githubusercontent.com/111143703/197261498-fe6ff27e-adf7-4d23-807a-e1a58b73bb02.png)
+![image](https://user-images.githubusercontent.com/111143703/195912043-6b8b9c18-4feb-4285-a8b8-7a3b4caa0082.png)
 
 La comunicación MQTT (MQ Telemetry Transport) es un protocolo importante en la Iot basado en la pila TCP/IP, este funciona al iniciar el broker del protocolo, es muy importante en el proyecto del semillero, puesto que es muy útil, este posee una conexión abierta hasta que el cliente finalice la comunicación, es decir que no tendrá interrupciones de envío de datos con ubidots, lo cual facilita la transmisión de datos, esto se realiza mediante un mensaje o código CONNECT, en donde se envía la información de la red y el protocolo responde con CONNACK, el resultado de la conexión en caso de ser exitosa o no. Por último cabe mencionar que las ventajas de este protocolo conectado con la plataforma Ubidots, es la seguridad y calidad de servicio, requiere un ancho de banda mínimo en la transmisión de datos tanto para la humedad y las diferentes variables medidas en el proyecto a través del senado de los microcontroladores implementados.
 
@@ -124,7 +126,7 @@ Comunicación entre ubidots y telegram
 
 Con el protocolo TCP/IP se evidencia la transmisión de datos entre ubidots y la aplicación móvil Telegram, este fue implementado a través de un bot el cual sirve de generador de alarmas para el semillero, obtenido picos de temperatura, humedad y el porcentaje de luz en este jardín portátil.Todo se realiza a través de la aplicación Node-Red el cual se basa en el mismo protocolo de comunicación mencionando el uso de wifi, el cual es una herramienta inalámbrica la cual permite este tipo de conexión sin ningún requerimiento de cableado en el sistema realizado.
 
-![image](https://user-images.githubusercontent.com/111143703/195912043-6b8b9c18-4feb-4285-a8b8-7a3b4caa0082.png)
+![image](https://user-images.githubusercontent.com/111143703/197261498-fe6ff27e-adf7-4d23-807a-e1a58b73bb02.png)
 ![image](https://user-images.githubusercontent.com/111143703/197262485-7e58b01c-587c-40c5-8331-392a117af7a4.png)
 
 
