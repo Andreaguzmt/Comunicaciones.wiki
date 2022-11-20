@@ -4,12 +4,14 @@ Para dar desarrollo a la guía número tres de sistema IoT se plantea  un sistem
 
 # Esquemático
 ## Implementaron de Hardware
+
 ![image](https://user-images.githubusercontent.com/110694269/195079103-b0284f42-d921-4be1-8a21-6b9acb6e2d49.png)
 
 Para la correcta implementación del sistema se debe analizar que la cantidad de variables a sensar, la primera de ellas es la humedad de suelo donde se encuentran los distintos procesos de crecimiento de las plantas este se encuentra digitalizado en el pin 36 del microcontrolador, el siguiente es un sensor de temperatura ambiente DHT11, el cual se encuentra conectado en el pin 23, para este caso este sensor recibirá un tratamiento especial ya que su capacidad de medición, es de las variables de temperatura ambiente y humedad en un mismo momento, por tanto debe ser tratado, el sensor de luminosidad o fototransistor conectado al pin 22 este indica la cantidad lumínica en el sistema, esta se regula mediante un potenciómetro. Por último cuando el nivel del suelo se encuentre en un aspecto de sequía una motobomba sumergible interactúa hasta que el suelo se encuentre en condiciones óptimas.
 
 ## implementación de sistema Global
-   ![image](https://user-images.githubusercontent.com/110694269/194984172-f8092105-dab8-4995-a062-148c15dceb60.png)
+
+![image](https://user-images.githubusercontent.com/110694269/194984172-f8092105-dab8-4995-a062-148c15dceb60.png)
 
 # Materiales
 ## Elementos de implementación Hardware
@@ -48,6 +50,7 @@ Entre los protocolos de IoT no existe una estandarización, pero si se tienen al
 ### MQTT
 MQ Telemetry Transport.
 Sigue un modelo de publicación-suscripción, permitiendo la comunicación entre un gran número de dispositivos. Para su funcionamiento, un servidor central llamado broker se encarga de recibir los mensajes de los dispositivos emisores y distribuirlos entre los receptores. Los mensajes, además, se organizan por etiquetas de forma jerárquica.
+
 ![image](https://user-images.githubusercontent.com/110694269/195080594-f10d6151-0349-48d6-90b1-5f8a5708e092.png)
 
 El funcionamiento del MQTT es un servicio de mensajería push con patrón publicador/suscriptor (pub-sub), este tipo de infraestructuras los clientes se conectan con un servidor central denominado broker.
@@ -55,11 +58,11 @@ Para filtrar los mensajes que son enviados a cada cliente los mensajes se dispon
 
 Los clientes inician una conexión TCP/IP con el broker, el cual mantiene un registro de los clientes conectados. Esta conexión se mantiene abierta hasta que el cliente la finaliza.
 Para ello el cliente envía un mensaje CONNECT que contiene información necesaria. El broker responde con un mensaje CONNACK, que contiene el resultado de la conexión, para enviar los mensajes el cliente emplea mensajes PUBLISH, que contiene el topic y el payload y para suscribirse y describirse se emplean mensajes SUBSCRIBE y UNSUSCRIBE, que el servidor responde con SUBACK y UNSUBACK.
-     ![image](https://user-images.githubusercontent.com/110694269/195081213-fb8d891b-ef9b-48d7-8018-e4b3702bace7.png)
+![image](https://user-images.githubusercontent.com/110694269/195081213-fb8d891b-ef9b-48d7-8018-e4b3702bace7.png)
 
 * Escritura de mensajes.
 Uno de los componentes más importantes del protocolo MQTT es la definición y tipología de los mensajes, ya que son una de las bases de la agilidad en la que radica su fortaleza. Cada mensaje consta de 3 partes:
-     ![image](https://user-images.githubusercontent.com/110694269/195081357-249ba8dc-c06c-4c97-88a1-ca93011e3b72.png)
+![image](https://user-images.githubusercontent.com/110694269/195081357-249ba8dc-c06c-4c97-88a1-ca93011e3b72.png)
   
 * Cabecera fija. Ocupa 2 a 5 bytes, obligatorio. Consta de un código de control, que identifica el tipo de mensaje enviado, y de la longitud del mensaje. La longitud se codifica en 1 a 4 bytes, de los cuales se emplean los 7 primeros bits, y el último es un bit de continuidad.
 * Cabecera variable. Opcional, contiene información adicional que es necesaria en ciertos mensajes o situaciones.
@@ -85,8 +88,6 @@ La primera versión del estándar 802.11 fue lanzada en 1997, después de 7 año
 Por tratarse de una tecnología de transmisión por radiofrecuencia, el IEEE (Institute of Electrical and Electronic Engineers) determinó que el estándar pudiera operar en el rango de frecuencias de 2,4 GHz y 2.4835 GHz, una de las ya mencionadas bandas ISM. Las versiones de wifi son 802.11b, 802.11a, 802.11g, 802.11n, 802.11ac esta es la última versión su características de bandas en la velocidad de procesamiento de 433 Mb/s pero puede ser superior a 6Gb/s se conoce como wifi 5g Trabajando a 5Ghz
 
 ![image](https://user-images.githubusercontent.com/111143703/195845197-f1df2900-a7d8-4e64-a0bd-5441fa8a154a.png)
-
-
 
 # LoT y edge computing
 Este complemento proporciona una mayor cobertura y potencia informática, disminuyendo la latencia de comunicación entre los dispositivos de lot y las redes de Ti centrales que se conectan. 
@@ -127,6 +128,7 @@ Comunicación entre ubidots y telegram
 Con el protocolo TCP/IP se evidencia la transmisión de datos entre ubidots y la aplicación móvil Telegram, este fue implementado a través de un bot el cual sirve de generador de alarmas para el semillero, obtenido picos de temperatura, humedad y el porcentaje de luz en este jardín portátil.Todo se realiza a través de la aplicación Node-Red el cual se basa en el mismo protocolo de comunicación mencionando el uso de wifi, el cual es una herramienta inalámbrica la cual permite este tipo de conexión sin ningún requerimiento de cableado en el sistema realizado.
 
 ![image](https://user-images.githubusercontent.com/111143703/197261498-fe6ff27e-adf7-4d23-807a-e1a58b73bb02.png)
+
 ![image](https://user-images.githubusercontent.com/111143703/197262485-7e58b01c-587c-40c5-8331-392a117af7a4.png)
 
 
