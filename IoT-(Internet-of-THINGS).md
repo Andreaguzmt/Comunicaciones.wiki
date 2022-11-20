@@ -125,7 +125,6 @@ Comunicación entre ubidots y telegram
 Con el protocolo TCP/IP se evidencia la transmisión de datos entre ubidots y la aplicación móvil Telegram, este fue implementado a través de un bot el cual sirve de generador de alarmas para el semillero, obtenido picos de temperatura, humedad y el porcentaje de luz en este jardín portátil.Todo se realiza a través de la aplicación Node-Red el cual se basa en el mismo protocolo de comunicación mencionando el uso de wifi, el cual es una herramienta inalámbrica la cual permite este tipo de conexión sin ningún requerimiento de cableado en el sistema realizado.
 
 ![image](https://user-images.githubusercontent.com/111143703/195912043-6b8b9c18-4feb-4285-a8b8-7a3b4caa0082.png)
-
 ![image](https://user-images.githubusercontent.com/111143703/197262485-7e58b01c-587c-40c5-8331-392a117af7a4.png)
 
 
